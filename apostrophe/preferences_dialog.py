@@ -76,6 +76,12 @@ class PreferencesDialog:
             self.settings.get_value("spellcheck"))
         self.spellcheck_switch.connect("state-set", self.on_spellcheck)
 
+        self.mermaid_switch = self.builder.get_object("mermaid_switch")
+        self.mermaid_switch.set_active(
+            self.settings.get_value("mermaid"))
+        self.mermaid_switch.connect("state-set", self.on_mermaid)
+
+
         input_format_store = Gtk.ListStore(int, str)
         input_format = self.settings.get_string("input-format")
         input_format_active = 0
@@ -110,6 +116,10 @@ class PreferencesDialog:
 
     def on_spellcheck(self, _, state):
         self.settings.set_boolean("spellcheck", state)
+        return False
+
+    def on_mermaid(self, _, state):
+        self.settings.set_boolean("mermaid", state)
         return False
 
     def on_input_format(self, combobox):
