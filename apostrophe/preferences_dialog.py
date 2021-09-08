@@ -80,6 +80,10 @@ class PreferencesDialog:
         self.mermaid_switch.set_active(
             self.settings.get_value("mermaid"))
         self.mermaid_switch.connect("state-set", self.on_mermaid)
+        self.mermaid_help_button = self.builder.get_object(
+            "mermaid_help_button")
+        self.mermaid_help_button.connect(
+            'clicked', self.on_mermaid_help)
 
 
         input_format_store = Gtk.ListStore(int, str)
@@ -129,3 +133,6 @@ class PreferencesDialog:
     def on_input_format_help(self, _):
         fmt = self.formats[self.input_format_combobox.get_active()]
         webbrowser.open(fmt["help"])
+
+    def on_mermaid_help(self, _):
+        webbrowser.open("https://github.com/raghur/mermaid-filter")
