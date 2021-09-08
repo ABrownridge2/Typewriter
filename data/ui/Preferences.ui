@@ -136,6 +136,7 @@
                 <property name="visible">True</property>
                 <property name="can-focus">True</property>
                 <property name="halign">end</property>
+                <property name="valign">center</property>
               </object>
               <packing>
                 <property name="left-attach">2</property>
@@ -143,7 +144,16 @@
               </packing>
             </child>
             <child>
-              <placeholder/>
+              <object class="GtkButton" id="mermaid_help_button">
+                <property name="visible">True</property>
+                <property name="can-focus">True</property>
+                <property name="receives-default">False</property>
+                <property name="image">help1</property>
+              </object>
+              <packing>
+                <property name="left-attach">1</property>
+                <property name="top-attach">2</property>
+              </packing>
             </child>
             <child>
               <placeholder/>
@@ -184,5 +194,10 @@
         </child>
       </object>
     </child>
+  </object>
+  <object class="GtkImage" id="help1">
+    <property name="visible">True</property>
+    <property name="can-focus">False</property>
+    <property name="icon-name">dialog-information-symbolic</property>
   </object>
 </interface>
