@@ -30,6 +30,13 @@
         Use the color scheme in the application's UI and in the text area.
       </description>
     </key>
+    <key name='mermaid' type='b'>
+      <default>false</default>
+      <summary>Render mermaid graphs</summary>
+      <description>
+        Enable or disable mermaid renderer
+      </description>
+    </key>
     <key name='spellcheck' type='b'>
       <default>true</default>
       <summary>Check spelling while typing</summary>

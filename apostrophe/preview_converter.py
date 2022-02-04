@@ -4,7 +4,9 @@ from threading import Thread
 from gi.repository import GLib
 
 from apostrophe import helpers
+from apostrophe.settings import Settings
 from apostrophe.theme_switcher import Theme, ThemeSwitcher
+
 
 
 class PreviewConverter:
@@ -13,6 +15,7 @@ class PreviewConverter:
     def __init__(self):
         super().__init__()
 
+        self.settings = Settings.new()
         self.queue = Queue()
         worker = Thread(target=self.__do_convert, name="preview-converter")
         worker.daemon = True
@@ -47,6 +50,8 @@ class PreviewConverter:
                     helpers.get_media_path('/lua/relative_to_absolute.lua'),
                     '--lua-filter=' +
                     helpers.get_media_path('/lua/task-list.lua')]
+            if self.settings.get_value("mermaid"):
+                args+= ['-F', 'mermaid-filter']
             text = helpers.pandoc_convert(text, to="html5", args=args)
 
             GLib.idle_add(callback, text, *user_data)

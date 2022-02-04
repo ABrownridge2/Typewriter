@@ -33,6 +33,7 @@ gi.require_version('Handy', '1')
 from gi.repository import Gtk, Gdk, Gio, GObject, Handy
 
 from apostrophe import helpers
+from apostrophe.settings import Settings
 from apostrophe.theme_switcher import Theme
 
 LOGGER = logging.getLogger('apostrophe')
@@ -107,6 +108,7 @@ class ExportDialog:
 
     def __init__(self, file, _format, text):
         self.format = _format
+        self.settings = Settings.new()
         self.text = text
 
         self._show_texlive_warning = (self.format == "pdf" and
@@ -148,6 +150,8 @@ class ExportDialog:
             file = self.dialog.get_file()
             fmt = self.formats[self.format]["to"]
             args = self.formats[self.format]["args"]
+            if self.settings.get_value("mermaid"):
+                args += ["-F", "mermaid-filter"]
 
             if response == Gtk.ResponseType.ACCEPT:
                 try:
