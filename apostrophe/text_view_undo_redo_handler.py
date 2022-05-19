@@ -135,17 +135,21 @@ class UndoRedoHandler:
 
     Methods can be called directly, as well as be used as signal callbacks."""
 
-    def __init__(self):
+    def __init__(self, text_view):
         self.undo_stack = []
         self.redo_stack = []
         self.current_undo_group = None
         self.undo_in_progress = False
+        self.text_view = text_view
 
     def undo(self, text_view, _data=None):
         """Undo insertions or deletions. Undone actions are moved to redo stack.
 
         This method can be registered to a custom undo signal,
         or used independently."""
+
+        if text_view.hemingway_mode:
+            return
 
         if not self.undo_stack:
             return
