@@ -17,8 +17,7 @@ Manuel Genovés &lt;manuel.genoves@gmail.com&gt;
 Gonçalo Silva &lt;goncalossilva@gmail.com&gt;
 Thomas Lavend &lt;lavendthomas@outlook.be&gt;
 Vova Kolobok
-Kevin Kandlbinder &lt;kevin@kevink.dev&gt;
-    </property>
+Kevin Kandlbinder &lt;kevin@kevink.dev&gt;</property>
     <property name="translator_credits" translatable="yes" comments="Put your name in here, like this:&#10;Manuel Genovés &lt;manuel.genoves@gmail.com&gt;">translator-credits</property>
     <property name="artists">Tobias Bernard &lt;hi@tobiasbernard.com&gt;</property>
     <property name="logo_icon_name">@app-id@</property>

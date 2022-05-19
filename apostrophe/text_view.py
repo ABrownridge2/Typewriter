@@ -91,7 +91,7 @@ class ApostropheTextView(Gtk.TextView):
         self.gspell_view.basic_setup()
 
         # Undo / redo
-        self.undo_redo = UndoRedoHandler(self)
+        self.undo_redo = UndoRedoHandler()
         self.get_buffer().connect('begin-user-action',
                                   self.undo_redo.on_begin_user_action)
         self.get_buffer().connect('end-user-action',
