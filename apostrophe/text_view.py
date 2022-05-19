@@ -86,8 +86,6 @@ class ApostropheTextView(Gtk.TextView):
     def __init__(self):
         super().__init__()
 
-        #self.connect('button-press-event', self.on_button_press)
-
         # Spell checking
         self.gspell_view = Gspell.TextView.get_from_gtk_text_view(self)
         self.gspell_view.basic_setup()
