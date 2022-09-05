@@ -191,9 +191,19 @@ class ApostropheTextView(Gtk.TextView):
         self.grab_focus()
 
     @Gtk.Template.Callback()
+    def _on_button_press_event(self, _widget, event):
+        if self.hemingway_mode:
+            return event.button == 1
+
+
+    @Gtk.Template.Callback()
     def _on_key_press_event(self, _widget, event):
         if self.hemingway_mode:
-            return event.keyval == Gdk.KEY_BackSpace or event.keyval == Gdk.KEY_Delete
+            return (event.keyval == Gdk.KEY_BackSpace or event.keyval == Gdk.KEY_Delete or
+                    event.keyval == Gdk.KEY_Left or event.keyval == Gdk.KEY_Up or
+                    event.keyval == Gdk.KEY_Page_Up or event.keyval == Gdk.KEY_Home or
+                    event.keyval == Gdk.KEY_KP_Left or event.keyval == Gdk.KEY_KP_Up or
+                    event.keyval == Gdk.KEY_KP_Page_Up or event.keyval == Gdk.KEY_KP_Home)
 
         if event.state & Gdk.ModifierType.SHIFT_MASK == Gdk.ModifierType.SHIFT_MASK \
                 and event.keyval == Gdk.KEY_ISO_Left_Tab:  # Capure Shift-Tab

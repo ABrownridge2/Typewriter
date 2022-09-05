@@ -147,6 +147,9 @@ class UndoRedoHandler:
         This method can be registered to a custom undo signal,
         or used independently."""
 
+        if text_view.hemingway_mode:
+            return
+
         if not self.undo_stack:
             return
         self.undo_in_progress = True
