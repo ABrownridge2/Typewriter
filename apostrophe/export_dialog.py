@@ -243,6 +243,11 @@ class AdvancedExportDialog(Adw.Window):
                            "selected",
                            Gio.SettingsBindFlags.DEFAULT)
 
+        self.settings.bind("self-contained",
+                           self.sw_self_contained,
+                           "active",
+                           Gio.SettingsBindFlags.DEFAULT)
+
         self.settings.bind("use-syntax-highlighting",
                            self.sw_syntax_highlighting,
                            "enable-expansion",

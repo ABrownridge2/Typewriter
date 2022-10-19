@@ -143,6 +143,13 @@
         Size of the page for document export where supported.
       </description>
     </key>
+    <key name='self-contained' type='b'>
+      <default>true</default>
+      <summary>Self-contained</summary>
+      <description>
+				Whether to produce an HTML file with no external dependencies.
+      </description>
+    </key>
     <key name='use-syntax-highlighting' type='b'>
       <default>false</default>
       <summary>Syntax Highlighting</summary>
