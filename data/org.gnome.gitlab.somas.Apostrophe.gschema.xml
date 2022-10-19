@@ -147,7 +147,7 @@
       <default>true</default>
       <summary>Self-contained</summary>
       <description>
-				Whether to produce an HTML file with no external dependencies.
+        Whether to produce an HTML file with no external dependencies.
       </description>
     </key>
     <key name='use-syntax-highlighting' type='b'>
