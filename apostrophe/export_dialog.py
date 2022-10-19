@@ -32,6 +32,7 @@ gi.require_version('Gtk', '4.0')
 from gi.repository import Gtk, Gdk, Gio, GObject, Adw
 
 from apostrophe import helpers
+from apostrophe.settings import Settings
 from apostrophe.theme_switcher import Theme
 
 LOGGER = logging.getLogger('apostrophe')
@@ -197,6 +198,8 @@ class AdvancedExportDialog(Adw.Window):
                      'haddock',
                      'tango']
 
+    settings = Settings.new()
+
     def __init__(self, file, text, **kwargs):
         super().__init__(**kwargs)
 
@@ -219,6 +222,41 @@ class AdvancedExportDialog(Adw.Window):
 
         syntax_styles_list = helpers.liststore_from_list(self.syntax_styles)
         self.cmb_syntax_highlighting.set_model(syntax_styles_list)
+
+        self.settings.bind("stand-alone",
+                           self.sw_standalone,
+                           "active",
+                           Gio.SettingsBindFlags.DEFAULT)
+
+        self.settings.bind("table-of-contents",
+                           self.sw_toc,
+                           "active",
+                           Gio.SettingsBindFlags.DEFAULT)
+
+        self.settings.bind("number-sections",
+                           self.sw_numbers,
+                           "active",
+                           Gio.SettingsBindFlags.DEFAULT)
+
+        self.settings.bind("page-size",
+                           self.cmb_page_size,
+                           "selected",
+                           Gio.SettingsBindFlags.DEFAULT)
+
+        self.settings.bind("use-syntax-highlighting",
+                           self.sw_syntax_highlighting,
+                           "enable-expansion",
+                           Gio.SettingsBindFlags.DEFAULT)
+
+        self.settings.bind("highlight-style",
+                           self.cmb_syntax_highlighting,
+                           "selected",
+                           Gio.SettingsBindFlags.DEFAULT)
+
+        self.settings.bind("incremental-bullets",
+                           self.sw_incremental_bullets,
+                           "active",
+                           Gio.SettingsBindFlags.DEFAULT)
 
     def update_title(self):
         name = self.formats_list.get_selected_row().item.name

@@ -115,7 +115,54 @@
         Preferred relative size for the text.
       </description>
     </key>
-
+    <key name='stand-alone' type='b'>
+      <default>true</default>
+      <summary>Stand-alone</summary>
+      <description>
+        Whether header and footer are used in the export to include things like stylesheets and meta information.
+      </description>
+    </key>
+    <key name='table-of-contents' type='b'>
+      <default>false</default>
+      <summary>Table of Contents</summary>
+      <description>
+        Whether a table of contents shall be added in the export.
+      </description>
+    </key>
+    <key name='number-sections' type='b'>
+      <default>false</default>
+      <summary>Number Sections</summary>
+      <description>
+        Whether sections shall be numbered in the export.
+      </description>
+    </key>
+    <key name='page-size' type='i'>
+      <default>0</default>
+      <summary>Page size</summary>
+      <description>
+        Size of the page for document export where supported.
+      </description>
+    </key>
+    <key name='use-syntax-highlighting' type='b'>
+      <default>false</default>
+      <summary>Syntax Highlighting</summary>
+      <description>
+        Whether to use syntax highlighting in the exported file where supported.
+      </description>
+    </key>
+    <key name='highlight-style' type='i'>
+      <default>0</default>
+      <summary>Highlight Style</summary>
+      <description>
+        The style used for the syntax highlighting in the exported file if used and where supported.
+      </description>
+    </key>
+    <key name='incremental-bullets' type='b'>
+      <default>false</default>
+      <summary>Incremental Bullets</summary>
+      <description>
+        Whether one bullet point should be shown after another in a slideshow in exported presentation.
+      </description>
+    </key>
   </schema>
-
 </schemalist>
