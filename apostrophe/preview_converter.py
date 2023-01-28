@@ -1,11 +1,11 @@
+import os
 from queue import Queue
 from threading import Thread
 
 from gi.repository import GLib
 
-from apostrophe import helpers
+from apostrophe import helpers, config
 from apostrophe.theme_switcher import Theme, ThemeSwitcher
-
 
 class PreviewConverter:
     """Converts markdown to html using a background thread."""
@@ -47,7 +47,10 @@ class PreviewConverter:
                     '--lua-filter=' +
                     helpers.get_media_path('/lua/relative_to_absolute.lua'),
                     '--lua-filter=' +
-                    helpers.get_media_path('/lua/task-list.lua')]
+                    helpers.get_media_path('/lua/task-list.lua'),
+                    '-F' +
+                    os.path.join(config.PKGDATA_DIR, 'mermaid/pandoc-filter.js')
+                    ]
             text = helpers.pandoc_convert(text, to="html5", args=args)
 
             GLib.idle_add(callback, text, *user_data)

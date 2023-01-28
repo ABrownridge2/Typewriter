@@ -108,6 +108,10 @@ install_subdir(
 	'reference_files',
 	install_dir: pkgdatadir
 )
+install_subdir(
+	'mermaid',
+	install_dir: pkgdatadir
+)
 
 resources = gnome.compile_resources(
   meson.project_name(),
