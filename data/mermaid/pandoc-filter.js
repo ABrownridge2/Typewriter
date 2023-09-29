@@ -3,7 +3,7 @@
 import GLib from "gi://GLib";
 import Gtk from "gi://Gtk?version=4.0";
 import WebKit from "gi://WebKit?version=6.0";
-import Gio from "gi://Gio"
+import Gio from "gi://Gio";
 
 import * as pandoc from "./pandoc.js";
 
@@ -22,7 +22,6 @@ getStdin()
     loop.quit();
   });
 
-
 async function getStdin() {
   Gio._promisify(Gio.OutputStream.prototype, "splice_async", "splice_finish");
 
@@ -34,7 +33,7 @@ async function getStdin() {
     Gio.OutputStreamSpliceFlags.CLOSE_TARGET |
       Gio.OutputStreamSpliceFlags.CLOSE_SOURCE,
     GLib.PRIORITY_DEFAULT,
-    null,
+    null
   );
 
   const bytes = output_stream.steal_as_bytes();
@@ -63,8 +62,9 @@ const html = `
 
 function render(graph) {
   return new Promise((resolve, reject) => {
+    const network_session = WebKit.NetworkSession.new_ephemeral();
     const web_view = new WebKit.WebView({
-      "is-ephemeral": true,
+      network_session,
     });
 
     web_view.connect("load-changed", (_self, load_event) => {
@@ -76,23 +76,29 @@ function render(graph) {
       const id = `mermaid-${GLib.random_int()}`;
       const script = `mermaid.mermaidAPI.render("${id}", \`${graph.replaceAll(
         "`",
-        "\\`",
+        "\\`"
       )}\`);`;
 
-      web_view.run_javascript(script, null, (_self, async_result) => {
-        let result;
-        try {
-          const javascript_result =
-            web_view.run_javascript_finish(async_result);
-          const javascipt_value = javascript_result.get_js_value();
-          result = javascipt_value.to_string();
-        } catch (err) {
-          reject(err);
-          return;
-        }
+      web_view.evaluate_javascript(
+        script, // script
+        -1, // length
+        null, // world_name
+        null, // source_uri
+        null, // cancellable
+        (_self, async_result) => {
+          let result;
+          try {
+            result = web_view
+              .evaluate_javascript_finish(async_result)
+              ?.to_string();
+          } catch (err) {
+            reject(err);
+            return;
+          }
 
-        resolve(result);
-      });
+          resolve(result);
+        }
+      );
     }
 
     web_view.load_html(html, null);
@@ -106,12 +112,12 @@ async function mermaid({ t: type, c: value }) {
   const graph = value[1];
   if (!graph) return null;
 
-  let svg
+  let svg;
   try {
     svg = await render(graph);
   } catch (err) {
     // logError(err)
-    return null
+    return null;
   }
 
   return pandoc.Para([pandoc.RawInline("html", svg)]);
