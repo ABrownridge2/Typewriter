@@ -22,7 +22,7 @@
                 <style>
                   <class name="title-2"/>
                 </style>
-                <property name="label" translatable="yes">TexLive Required</property>
+                <property name="label" translatable="yes">TeXLive Required</property>
                 <property name="use-markup">1</property>
                 <property name="justify">center</property>
                 <property name="margin-bottom">16</property>
