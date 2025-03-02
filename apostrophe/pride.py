@@ -109,10 +109,8 @@ def apply_seasonal_style(widget, season=None):
     for s in Season.all():
         widget.remove_css_class(css_class(s))
 
-    print(season)
     if season is None:
         season = Season.current()
-    print(season)
     if season:
         print(f"Adding pride CSS class {css_class(season)}")
         widget.add_css_class(css_class(season))
