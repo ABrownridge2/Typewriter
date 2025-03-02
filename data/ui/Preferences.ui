@@ -33,6 +33,12 @@
               </object>
             </child>
             <child>
+              <object class="AdwSwitchRow" id="sync_scroll_row">
+                <property name="title" translatable="yes">Sync Preview Scroll</property>
+                <property name="subtitle" translatable="yes">Sync scroll percentage of preview and source pane/window.</property>
+              </object>
+            </child>
+            <child>
               <object class="AdwComboRow" id="input_format_comborow">
                 <property name="title" translatable="yes">Input Format</property>
                 <property name="subtitle" translatable="yes">Flavor of markdown Apostrophe will use</property>

@@ -111,6 +111,7 @@ class ApostrophePreferencesDialog(Adw.PreferencesDialog):
     input_format_comborow = Gtk.Template.Child()
     preview_security_comborow = Gtk.Template.Child()
     bigger_text_row = Gtk.Template.Child()
+    sync_scroll_row = Gtk.Template.Child()
 
     settings = Settings.new()
 
@@ -150,6 +151,11 @@ class ApostrophePreferencesDialog(Adw.PreferencesDialog):
 
         self.settings.bind("spellcheck",
                            self.spellcheck_row,
+                           "active",
+                           Gio.SettingsBindFlags.DEFAULT)
+
+        self.settings.bind("sync-scroll",
+                           self.sync_scroll_row,
                            "active",
                            Gio.SettingsBindFlags.DEFAULT)
 
