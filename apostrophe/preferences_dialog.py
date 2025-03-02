@@ -32,6 +32,7 @@ from gettext import gettext as _
 
 from apostrophe.preview_security import PreviewSecurity
 from apostrophe.settings import Settings
+from apostrophe.pride import Season
 
 
 class InputFormat(GObject.Object):
@@ -57,6 +58,19 @@ class SecurityFormat(GObject.Object):
         super().__init__(**kwargs)
         self.id: int = id
         self.name: str = name
+
+
+class PrideSeason(GObject.Object):
+    __gtype_name__ = "PrideSeason"
+
+    value = GObject.property(type=str)
+    name = GObject.property(type=str)
+
+    def __init__(self, value, name, **kwargs):
+        super().__init__(**kwargs)
+        self.value: str = value
+        self.name: str = name
+
 
 @Gtk.Template(resource_path='/org/gnome/gitlab/somas/Apostrophe/ui/Preferences.ui')
 class ApostrophePreferencesDialog(Adw.PreferencesDialog):
@@ -111,6 +125,8 @@ class ApostrophePreferencesDialog(Adw.PreferencesDialog):
     input_format_comborow = Gtk.Template.Child()
     preview_security_comborow = Gtk.Template.Child()
     bigger_text_row = Gtk.Template.Child()
+    pride_colors_comborow = Gtk.Template.Child()
+    seasonal_override_switchrow = Gtk.Template.Child()
 
     settings = Settings.new()
 
@@ -143,6 +159,22 @@ class ApostrophePreferencesDialog(Adw.PreferencesDialog):
         if current_security_level:
             self.preview_security_comborow.set_selected(current_security_level)
 
+        pride_colors = Gio.ListStore.new(PrideSeason)
+        for i, color in enumerate(Season.all()):
+            pride_colors.append(
+                PrideSeason(
+                    color,
+                    color.name.title()
+                )
+            )
+            if color.name.lower() == self.settings.get_string("pride-season"):
+                current_pride = i
+            pass
+
+        self.pride_colors_comborow.set_model(pride_colors)
+        self.pride_colors_comborow.set_selected(current_pride or 0)
+
+
         self.settings.bind("autohide-headerbar",
                            self.autohide_headerbar_row,
                            "active",
@@ -157,6 +189,12 @@ class ApostrophePreferencesDialog(Adw.PreferencesDialog):
                            self.bigger_text_row,
                            "active",
                            Gio.SettingsBindFlags.DEFAULT)
+        self.settings.bind(
+            "override-seasonal-style",
+            self.seasonal_override_switchrow,
+            "active",
+            Gio.SettingsBindFlags.DEFAULT
+        )
 
     @Gtk.Template.Callback()
     def on_input_format(self, _widget, _index):
@@ -172,3 +210,8 @@ class ApostrophePreferencesDialog(Adw.PreferencesDialog):
     def on_security(self, _widget, _index):
         fmt = self.preview_security_comborow.get_selected_item()
         self.settings.set_enum("preview-security", fmt.id)
+
+    @Gtk.Template.Callback()
+    def on_pride(self, _widget, _index):
+        pride = self.pride_colors_comborow.get_selected_item()
+        self.settings.set_string("pride-season", pride.name.lower())

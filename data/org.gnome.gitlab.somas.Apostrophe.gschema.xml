@@ -134,6 +134,36 @@
         Whether the toolbar is shown or not.
       </description>
     </key>
+    <key name='pride-season' type='s'>
+      <choices>
+        <choice value="intersex"/>
+        <choice value="lesbian"/>
+        <choice value="aids"/>
+        <choice value="autism"/>
+        <choice value="pan"/>
+        <choice value="trans"/>
+        <choice value="aro"/>
+        <choice value="ace"/>
+        <choice value="bi"/>
+        <choice value="non-binary"/>
+        <choice value="pride"/>
+        <choice value="disability"/>
+        <choice value="black-history"/>
+        <choice value="none"/>
+      </choices>
+      <default>"none"</default>
+      <summary>Pride Season</summary>
+      <description>
+        Used for custom progress bar styling with pride flags.
+      </description>
+    </key>
+    <key name='override-seasonal-style' type='b'>
+      <default>false</default>
+      <summary>Override Seasonal Style</summary>
+      <description>
+        Whether the user-chosen style overrides the current season
+      </description>
+    </key>
 
   </schema>
 

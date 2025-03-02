@@ -70,6 +70,25 @@
               </object>
             </child>
           </object>
+          <object class="AdwPreferencesGroup">
+            <child>
+              <object class="AdwSwitchRow" id="seasonal_override_switchrow">
+                <property name="title" translatable="yes">Use Custom Pride Style</property>
+                <property name="subtitle" translatable="yes">Whether your style overrides the seasonal style.</property>
+              </object>
+            </child>
+            <child>
+              <object class="AdwComboRow" id="pride_colors_comborow">
+                <property name="activatable" bind-source="seasonal_override_switchrow" bind-property="active" bind-flags="sync-create"/>
+                <property name="title" translatable="yes">Progress Bar Style</property>
+                <property name="subtitle" translatable="yes">Select a gradient for the saving progress bar.</property>
+                <property name="expression">
+                  <lookup name="name" type="SecurityFormat"/>
+                </property>
+                <signal name="notify::selected" handler="on_pride"/>
+              </object>
+            </child>
+          </object>
         </child>
       </object>
     </child>
