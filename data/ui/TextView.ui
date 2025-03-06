@@ -25,6 +25,11 @@
       </object>
     </child>
     <child>
+      <object class="GtkEventControllerKey" id="key_controller">
+        <property name="propagation-phase">capture</property>
+      </object>
+    </child>
+    <child>
       <object class='GtkShortcutController'>
         <child>
           <object class='GtkShortcut'>
@@ -90,6 +95,7 @@
       <class name="apostrophe-editor" />
     </style>
     <signal name="notify::focus-mode" handler="_on_focus_mode_update" />
+    <signal name="notify::vim-mode" handler="_on_vim_mode_update" />
     <signal name="notify::spellcheck" handler="_on_spellcheck_update" />
     <signal name="notify::bigger-text" handler="_update_horizontal_margin" />
   </template>

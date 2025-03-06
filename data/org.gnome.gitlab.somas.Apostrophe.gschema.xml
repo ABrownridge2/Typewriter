@@ -85,6 +85,13 @@
         Maximum number of characters per line within the editor.
       </description>
     </key>
+    <key name='vim-mode' type='b'>
+      <default>false</default>
+      <summary>Vim Mode</summary>
+      <description>
+        Whether the editor uses vim motions or not.
+      </description>
+    </key>
     <key name='hemingway-mode' type='b'>
       <default>false</default>
       <summary>Hemingway Mode</summary>

@@ -81,6 +81,10 @@
         <attribute name="label" translatable="yes">_Focus Mode</attribute>
         <attribute name="action">win.focus_mode</attribute>
       </item>
+      <item>
+        <attribute name="label" translatable="yes">_Vim Mode</attribute>
+        <attribute name="action">win.vim_mode</attribute>
+      </item>
     </section>
     <section>
       <item>

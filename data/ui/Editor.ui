@@ -18,13 +18,21 @@
                     <property name="hexpand">1</property>
                     <property name="vexpand">1</property>
                     <child>
-                        <object class="ApostropheTextView" id="textview">
-                        </object>
+                      <object class="ApostropheTextView" id="textview" />
                     </child>
                   </object>
                 </property>
               </object>
             </property>
+            <child type="overlay">
+              <object class="GtkLabel">
+                <property name="margin-bottom">8</property>
+                <property name="margin-start">8</property>
+                <property name="valign">end</property>
+                <property name="halign">start</property>
+                <property name="label" bind-source="textview" bind-property="vim-bar-text" bind-flags="sync-create"/>
+              </object>
+            </child>
             <child type="overlay">
               <object class="ApostropheBottomBar">
                 <property name="valign">end</property>
