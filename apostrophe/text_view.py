@@ -51,16 +51,18 @@ class ApostropheTextView(GtkSource.View):
     - Preview popover (via TextBufferMarkupHandler)
     - Drag and drop
     - Scrolling (via TextViewScroller)
-    - The various modes supported by Apostrophe (e. Focus Mode, Hemingway Mode)
+    - The various modes supported by Apostrophe (e. Focus Mode, Hemingway Mode, Vim Mode)
     """
 
     __gtype_name__ = "ApostropheTextView"
 
     bigger_text = GObject.Property(type=bool, default=False)
     focus_mode = GObject.Property(type=bool, default=False)
+    vim_mode = GObject.Property(type=bool, default=False)
     font_size = GObject.Property(type=int, default=16)
     line_chars = GObject.Property(type=int, default=66)
     spellcheck = GObject.Property(type=bool, default=True)
+    vim_bar_text = GObject.Property(type=str, default="")
 
     scroller = None
 
@@ -77,6 +79,7 @@ class ApostropheTextView(GtkSource.View):
             self.scroller.set_scroll_scale_(scale)
 
     gesture_controller = Gtk.Template.Child()
+    key_controller = Gtk.Template.Child()
 
     def __init__(self):
         super().__init__()
@@ -96,7 +99,18 @@ class ApostropheTextView(GtkSource.View):
 
         self.settings.bind("spellcheck", self.adapter,
                            "enabled", Gio.SettingsBindFlags.DEFAULT)
-        
+
+        self.key_controller.connect_after('key-pressed', self._on_key_pressed)
+
+        # Vim Mode
+        self.vim_im_context = GtkSource.VimIMContext.new()
+        self.vim_im_context.bind_property(
+            source_property="command-bar-text",
+            target=self,
+            target_property="vim_bar_text",
+            flags=GObject.BindingFlags.SYNC_CREATE,
+        )
+
         # Preview popover
         self.preview_popover = InlinePreview(self)
         action = Gio.SimpleAction.new("open_inline_preview")
@@ -106,7 +120,7 @@ class ApostropheTextView(GtkSource.View):
         group.add_action(action)
 
         self.insert_action_group("text", group)
-        
+
         peek_menu = Gio.Menu()
         peek_item = Gio.MenuItem.new("Peek", 'text.open_inline_preview')
         peek_menu.append_item(peek_item)
@@ -118,11 +132,6 @@ class ApostropheTextView(GtkSource.View):
         extra_menu.append_section(None, spellchecking_menu)
 
         self.set_extra_menu(extra_menu)
-
-        key = Gtk.EventControllerKey.new()
-        key.set_propagation_phase(Gtk.PropagationPhase.CAPTURE)
-        key.connect_after('key-pressed', self._on_key_pressed)
-        self.add_controller(key)
 
         # Markup
         self.markup = MarkupHandler(self)
@@ -290,6 +299,16 @@ class ApostropheTextView(GtkSource.View):
         self.markup.apply()
         self.smooth_scroll_to()
         self._on_spellcheck_update()
+        self.grab_focus()
+
+    @Gtk.Template.Callback()
+    def _on_vim_mode_update(self, *args, **kwargs):
+        if self.vim_mode:
+            self.key_controller.set_im_context(self.vim_im_context)
+            self.vim_im_context.set_client_widget(self)
+        else:
+            self.key_controller.set_im_context(None)
+            self.vim_im_context.set_client_widget(None)
         self.grab_focus()
 
     @Gtk.Template.Callback()

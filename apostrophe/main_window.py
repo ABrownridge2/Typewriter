@@ -169,6 +169,9 @@ class MainWindow(Adw.ApplicationWindow):
         action = Gio.PropertyAction.new("focus_mode", self.textview, "focus-mode")
         self.add_action(action)
 
+        action = Gio.PropertyAction.new("vim_mode", self.textview, "vim-mode")
+        self.add_action(action)
+
         action = Gio.PropertyAction.new("hemingway_mode", self.textview.buffer, "hemingway-mode")
         self.add_action(action)
         self.textview.connect("notify::hemingway-mode", self.show_hemingway_toast)
@@ -285,6 +288,7 @@ class MainWindow(Adw.ApplicationWindow):
         self.preview = self.settings.get_boolean("preview-active")
 
         self.textview.buffer.hemingway_mode = self.settings.get_boolean("hemingway-mode")
+        self.textview.vim_mode = self.settings.get_boolean("vim-mode")
 
         self.new_document()
 
@@ -712,6 +716,7 @@ class MainWindow(Adw.ApplicationWindow):
         self.settings.set_enum("preview-mode", self.preview_layout)
         self.settings.set_boolean("preview-active", self.preview)
         self.settings.set_boolean("hemingway-mode", self.textview.buffer.hemingway_mode)
+        self.settings.set_boolean("vim-mode", self.textview.vim_mode)
         self.settings.set_boolean("toolbar-active", self.editor.toolbar_revealer.extra_toolbar_revealed)
         self.settings.set_boolean("spellcheck", self.textview.adapter.get_enabled())
 
