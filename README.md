@@ -16,6 +16,7 @@ Also several unofficial builds are available:
 
 * Nix(OS): [`pkgs.apostrophe`](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/editors/apostrophe/default.nix)
 * [Fedora](https://src.fedoraproject.org/rpms/apostrophe): `sudo dnf install apostrophe`
+* [Arch Linux](https://archlinux.org/packages/extra/any/apostrophe/): `# pacman -Syu apostrophe`
 
 ## Code of Conduct
 
