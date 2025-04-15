@@ -30,6 +30,12 @@
     <key name="window-height" type="i">
       <default>600</default>
     </key>
+    <key name="is-maximized" type="b">
+      <default>false</default>
+    </key>
+    <key name="is-fullscreen" type="b">
+      <default>false</default>
+    </key>
     <key name='color-scheme' type='s'>
       <choices>
         <choice value="system"/>

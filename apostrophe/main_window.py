@@ -29,7 +29,7 @@ from apostrophe import helpers
 from apostrophe.editor import Editor
 from apostrophe.export_dialog import AdvancedExportDialog, ExportDialog
 from apostrophe.headerbars import BaseHeaderbar
-from apostrophe.helpers import App
+from apostrophe.helpers import App, bind_enum
 from apostrophe.panels import ApostrophePanels
 from apostrophe.preview_handler import PreviewHandler
 from apostrophe.preview_security import PreviewSecurity
@@ -52,8 +52,9 @@ class MainWindow(Adw.ApplicationWindow):
 
     editor = Gtk.Template.Child()
     save_progressbar = Gtk.Template.Child()
-    toolbar_revealer = Gtk.Template.Child()
+    headerbar_revealer = Gtk.Template.Child()
     headerbar = Gtk.Template.Child()
+    headerbar_narrow = Gtk.Template.Child()
     searchbar = Gtk.Template.Child()
     panels = Gtk.Template.Child()
     preview_stack = Gtk.Template.Child()
@@ -61,6 +62,9 @@ class MainWindow(Adw.ApplicationWindow):
     discard_infobar = Gtk.Template.Child()
     preview_spinner = Gtk.Template.Child()
     webview_snapshot = Gtk.Template.Child()
+
+    headerbars_breakpointbin = Gtk.Template.Child()
+    headerbars_breakpoint = Gtk.Template.Child()
 
     subtitle = GObject.Property(type=str)
     is_fullscreen = GObject.Property(type=bool, default=False)
@@ -83,16 +87,11 @@ class MainWindow(Adw.ApplicationWindow):
         # Preferences
         self.settings = Settings.new()
 
-        self.settings.bind("window-width", self, "default-width",
-                    Gio.SettingsBindFlags.DEFAULT)
-        self.settings.bind("window-height", self, "default-height",
-                    Gio.SettingsBindFlags.DEFAULT)
-
         # Connect signals that we can't connect on the UI file
         self.connect("notify::is-fullscreen", self._on_fullscreen)
+
         # Create new, empty file
         # TODO: load last opened file?
-
         self.current = File()
 
         # Setup text editor
@@ -130,9 +129,6 @@ class MainWindow(Adw.ApplicationWindow):
             apply_seasonal_style(self.save_progressbar)
 
         # Setup preview
-
-        self.preview_layout = self.settings.get_enum("preview-mode")
-
         self.preview_handler = PreviewHandler(self, self.textview, self.panels)
 
         # not really necessary but we'll keep a preview_layout property on the window
@@ -148,16 +144,11 @@ class MainWindow(Adw.ApplicationWindow):
         # preview security handler
         self.preview_security_handler = PreviewSecurityHandler(self)
 
-        # Setting up spellcheck
-        #self.settings.bind("spellcheck", self.textview,
-        #                   "spellcheck", Gio.SettingsBindFlags.GET)
-
-        # Setting up text size
-        self.settings.bind("bigger-text", self.textview,
-                           "bigger_text", Gio.SettingsBindFlags.GET)
-
-        self.settings.bind("characters-per-line", self.textview,
-                           "line_chars", Gio.SettingsBindFlags.GET)
+        # Headerbars breakpoint bin minimum size
+        self.headerbars_breakpointbin.set_size_request(
+            self.headerbar_narrow.measure(Gtk.Orientation.HORIZONTAL, -1).minimum,
+            self.headerbar_narrow.measure(Gtk.Orientation.VERTICAL, -1).minimum
+            )
 
         # Search and replace initialization
         self.searchbar.attach(self.textview)
@@ -290,10 +281,19 @@ class MainWindow(Adw.ApplicationWindow):
         scrollbar.set_margin_top(54)
         scrollbar.set_margin_bottom(48)
 
-
-        self.preview = self.settings.get_boolean("preview-active")
-
-        self.textview.buffer.hemingway_mode = self.settings.get_boolean("hemingway-mode")
+        # Bind gsettings
+        self.settings.bind("window-width", self, "default-width",
+            Gio.SettingsBindFlags.DEFAULT|Gio.SettingsBindFlags.GET_NO_CHANGES)
+        self.settings.bind("window-height", self, "default-height",
+            Gio.SettingsBindFlags.DEFAULT|Gio.SettingsBindFlags.GET_NO_CHANGES)
+        self.settings.bind("is-maximized", self, "maximized",
+            Gio.SettingsBindFlags.DEFAULT|Gio.SettingsBindFlags.GET_NO_CHANGES)
+        self.settings.bind("is-fullscreen", self, "fullscreened",
+            Gio.SettingsBindFlags.DEFAULT|Gio.SettingsBindFlags.GET_NO_CHANGES)
+        bind_enum(self.settings, "preview-mode", self, "preview-layout",
+            Gio.SettingsBindFlags.DEFAULT|Gio.SettingsBindFlags.GET_NO_CHANGES)
+        self.settings.bind("preview-active", self, "preview",
+            Gio.SettingsBindFlags.DEFAULT|Gio.SettingsBindFlags.GET_NO_CHANGES)
 
         self.new_document()
 
@@ -450,6 +450,10 @@ class MainWindow(Adw.ApplicationWindow):
         self.filechooser.add_filter(filefilter)
         self.filechooser.set_modal(True)
         self.filechooser.set_transient_for(self)
+
+        # / is the base path when the current file has not been saved
+        if self.current.base_path != "/":
+            self.filechooser.set_current_folder(Gio.File.new_for_path(self.current.base_path))
 
         title = self.current.title
         if not title.endswith(".md"):
@@ -695,17 +699,20 @@ class MainWindow(Adw.ApplicationWindow):
     def reveal_headerbar_bottombar(self, *args):
         self.editor.reveal_bottombar()
 
-        if not self.toolbar_revealer.get_reveal_child():
-            self.toolbar_revealer.set_reveal_child(True)
+        if not self.headerbar_revealer.get_reveal_child():
+            self.headerbar_revealer.set_reveal_child(True)
             self.remove_css_class("no-headerbar")
 
     def hide_headerbar_bottombar(self):
+        if self.headerbars_breakpointbin.get_current_breakpoint() == self.headerbars_breakpoint:
+            return
+
         if self.searchbar.search_mode_enabled or\
            self.discard_infobar.get_revealed():
             return
 
-        if self.toolbar_revealer.get_reveal_child():
-            self.toolbar_revealer.set_reveal_child(False)
+        if self.headerbar_revealer.get_reveal_child():
+            self.headerbar_revealer.set_reveal_child(False)
             self.add_css_class("no-headerbar")
 
         self.editor.hide_bottombar()
@@ -736,13 +743,6 @@ class MainWindow(Adw.ApplicationWindow):
         self.subtitle = subtitle
         self.headerbar.set_tooltip_text(subtitle)
 
-    def save_state(self):
-        self.settings.set_enum("preview-mode", self.preview_layout)
-        self.settings.set_boolean("preview-active", self.preview)
-        self.settings.set_boolean("hemingway-mode", self.textview.buffer.hemingway_mode)
-        self.settings.set_boolean("toolbar-active", self.editor.toolbar_revealer.extra_toolbar_revealed)
-        self.settings.set_boolean("spellcheck", self.textview.adapter.get_enabled())
-
     def do_close_request(self, *args):
         LOGGER.info('close request called')
 
@@ -752,24 +752,11 @@ class MainWindow(Adw.ApplicationWindow):
 
         # called if check_change decides we can throw away the contents of the textview
         def callback(window):
-            # save state if we're the last window group left
-            n_windows = len(window.get_application().get_main_windows())
-
-            if n_windows == 1:
-                window.save_state()
             window.close_anyway = True
             window.do_close_request()
 
         self.check_change(callback)
         return True
-
-    @Gtk.Template.Callback()
-    def spinner_map_cb(self, *args):
-        self.preview_spinner.set_spinning(True)
-
-    @Gtk.Template.Callback()
-    def spinner_unmap_cb(self, *args):
-        self.preview_spinner.set_spinning(False)
 
 #@dataclass
 class File(GObject.Object):
@@ -819,3 +806,7 @@ class File(GObject.Object):
         self.title = _("New File")
         self.name = ""
         self.security_level = PreviewSecurity.ASK
+
+    def do_dispose(self):
+        self.gfile = None
+        super().do_dispose()
