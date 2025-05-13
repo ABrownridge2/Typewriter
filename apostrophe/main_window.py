@@ -39,7 +39,7 @@ from apostrophe.stats_handler import StatsHandler
 from apostrophe.text_view import ApostropheTextView
 from apostrophe.text_view_format_inserter import FormatInserter
 from apostrophe.preview_security import PreviewSecurityHandler
-from apostrophe.pride import apply_seasonal_style
+from apostrophe.pride import apply_seasonal_style, Season
 
 LOGGER = logging.getLogger('apostrophe')
 
@@ -120,7 +120,13 @@ class MainWindow(Adw.ApplicationWindow):
         self.progressbar_animation.connect("done", fade_out_progressbar)
 
         # Setup pride progressbar
-        apply_seasonal_style(self.save_progressbar)
+        self.settings.connect("changed::pride-season", self.update_pride_season)
+        self.settings.connect("changed::override-seasonal-style", self.update_pride_season_override)
+        seasonal_override = self.settings.get_boolean("override-seasonal-style")
+        if seasonal_override:
+            self.update_pride_season(self.settings, "pride-season")
+        else:
+            apply_seasonal_style(self.save_progressbar)
 
         # Setup preview
         self.preview_handler = PreviewHandler(self, self.textview, self.panels)
@@ -294,6 +300,25 @@ class MainWindow(Adw.ApplicationWindow):
         if self.get_application()._application_id == 'org.gnome.gitlab.somas.Apostrophe.Devel':
             self.add_css_class('devel')
 
+    def update_pride_season(self, settings, key):
+        settings_string = settings.get_string(key)
+        preferred_season = Season.from_string(settings_string)
+        override_enabled = settings.get_boolean("override-seasonal-style")
+        if override_enabled:
+            apply_seasonal_style(self.save_progressbar, season=preferred_season)
+            pass
+        pass
+
+    def update_pride_season_override(self, settings, key):
+        override_enabled = settings.get_boolean(key)
+        if override_enabled:
+            season_name = settings.get_string("pride-season")
+            preferred_season = Season.from_string(season_name)
+            apply_seasonal_style(self.save_progressbar, season=preferred_season)
+        else:
+            apply_seasonal_style(self.save_progressbar)
+            pass
+        pass
 
     def on_text_changed(self, *_args):
         """called when the text changes, sets the self.did_change to true and

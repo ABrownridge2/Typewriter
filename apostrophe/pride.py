@@ -42,6 +42,13 @@ class Season(Enum):
     def all(cls):
         return list(cls)
 
+    @classmethod
+    def from_string(cls, string):
+        return next(
+            (season for season in cls.all() if season.value == string),
+            None
+        )
+
     def is_season(self, date):
         match self:
             case Season.INTERSEX:
@@ -98,11 +105,12 @@ class Season(Enum):
 def css_class(season):
     return f"flag-{season}"
 
-def apply_seasonal_style(widget):
-    for season in Season.all():
-        widget.remove_css_class(css_class(season))
+def apply_seasonal_style(widget, season=None):
+    for s in Season.all():
+        widget.remove_css_class(css_class(s))
 
-    current_season = Season.current()
-    if current_season:
-        print(f"Adding pride CSS class {css_class(current_season)}")
-        widget.add_css_class(css_class(current_season))
+    if season is None:
+        season = Season.current()
+    if season:
+        print(f"Adding pride CSS class {css_class(season)}")
+        widget.add_css_class(css_class(season))
