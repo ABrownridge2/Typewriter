@@ -30,8 +30,45 @@ function Image (element)
   return element
 end
 
+-- Hide magic pattern symbols  ^ $ ( ) % . [ ] * + - ?
+function plain(strTxt)
+  local strMagic = "([%^%$%(%)%%%.%[%]%*%+%-%?])"
+  -- Prefix every magic pattern character with a % escape character,
+  -- where %% is the % escape, and %1 is the original character capture.
+  strTxt = tostring(strTxt or ""):gsub(strMagic,"%%%1")
+  return strTxt
+end -- function plain
+
+function RawInline (element)
+  if element.format == 'html' then
+    -- capture src attribute and its value
+    _, _, key, value = string.find(element.text, '(src)%s*=%s?"([^"]+)"')
+    local fixed = fix_path(value)
+    -- escape % characters in fixed path
+    local safe_fixed = fixed:gsub("%%", "%%%%")
+    -- replace the relative path with the absolute one
+    element.text = element.text:gsub(plain(value), safe_fixed, 1)
+    return element
+  end
+end
+
+function RawBlock (element)
+  if element.format == 'html' then
+    -- capture src attribute and its value
+    _, _, key, value = string.find(element.text, '(src)%s*=%s?"([^"]+)"')
+    local fixed = fix_path(value)
+    -- escape % characters in fixed path
+    local safe_fixed = fixed:gsub("%%", "%%%%")
+    -- replace the relative path with the absolute one
+    element.text = element.text:gsub(plain(value), safe_fixed, 1)
+    return element
+  end
+end
+
 return {
   {Meta = Meta},
   {Link = Link},
-  {Image = Image}
+  {Image = Image},
+  {RawInline = RawInline},
+  {RawBlock = RawBlock}
 }
