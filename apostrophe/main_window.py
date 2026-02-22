@@ -538,6 +538,9 @@ class MainWindow(Adw.ApplicationWindow):
         self.filechooser.add_filter(markdown_filter)
         self.filechooser.add_filter(plaintext_filter)
 
+        if self.current.base_path != "/":
+            self.filechooser.set_current_folder(Gio.File.new_for_path(self.current.base_path))
+
         self.filechooser.connect("response", on_response)
         self.filechooser.show()
 
