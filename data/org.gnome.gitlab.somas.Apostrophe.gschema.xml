@@ -147,6 +147,13 @@
         Number of seconds between autosaves
       </description>
     </key>
+    <key name='ask-open-window' type='b'>
+      <default>false</default>
+      <summary>Ask where to open files</summary>
+      <description>
+        Show a dialog asking whether to open files in a new window or current window
+      </description>
+    </key>
 
   </schema>
 

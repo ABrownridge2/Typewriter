@@ -512,7 +512,12 @@ class MainWindow(Adw.ApplicationWindow):
 
         def on_response(dialog, response):
             if response == Gtk.ResponseType.ACCEPT:
-                self.get_application().open([dialog.get_file()], "")
+                selected_file = dialog.get_file()
+
+                if self.settings.get_boolean("ask-open-window"):
+                    self._show_open_window_dialog(selected_file)
+                else:
+                    self.get_application().open([selected_file], "")
 
         markdown_filter = Gtk.FileFilter.new()
         markdown_filter.add_mime_type('text/markdown')
@@ -544,9 +549,39 @@ class MainWindow(Adw.ApplicationWindow):
         self.filechooser.connect("response", on_response)
         self.filechooser.show()
 
+    def _show_open_window_dialog(self, file):
+        """Show dialog asking whether to open file in new or current window"""
+        file_info = file.query_info("standard::display-name",
+                                     Gio.FileQueryInfoFlags.NONE,
+                                     None)
+        filename = file_info.get_attribute_as_string("standard::display-name")
+
+        dialog = Adw.AlertDialog.new(_("Open File"),
+                                     _("Where do you want to open \"%s\"?") % filename)
+        dialog.add_response("cancel", _("Cancel"))
+        dialog.add_response("current", _("Current Window"))
+        dialog.add_response("new", _("New Window"))
+        dialog.set_response_appearance("new", Adw.ResponseAppearance.SUGGESTED)
+        dialog.set_default_response("new")
+        dialog.set_close_response("cancel")
+
+        def on_dialog_response(alert_dialog, response):
+            if response == "new":
+                self.get_application().open([file], "")
+            elif response == "current":
+                self.check_change(lambda _: self.load_file(file))
+
+        dialog.connect("response", on_dialog_response)
+        dialog.present(self)
+
     def open_from_gvariant(self, _action, gvariant):
         self.headerbar.open_menu.popdown()
-        self.get_application().open([Gio.File.new_for_uri(gvariant.get_string())], "")
+        file = Gio.File.new_for_uri(gvariant.get_string())
+
+        if self.settings.get_boolean("ask-open-window"):
+            self._show_open_window_dialog(file)
+        else:
+            self.get_application().open([file], "")
 
     def load_file(self, file=None):
         """Open File from command line or open / open recent etc."""
