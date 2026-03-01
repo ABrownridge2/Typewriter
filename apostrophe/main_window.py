@@ -593,8 +593,11 @@ class MainWindow(Adw.ApplicationWindow):
         if self.text_changed_handler_id:
             self.textview.get_buffer().disconnect(self.text_changed_handler_id)
 
-        if spelling_language := file.query_info("metadata::spelling-language", Gio.FileQueryInfoFlags.NONE).get_attribute_string("metadata::spelling-language"):
-            self.textview.spelling_checker.set_language(spelling_language)
+        try:
+            if spelling_language := file.query_info("metadata::spelling-language", Gio.FileQueryInfoFlags.NONE).get_attribute_string("metadata::spelling-language"):
+                self.textview.spelling_checker.set_language(spelling_language)
+        except GLib.GError:
+            pass
 
         self.current.gfile.load_contents_async(None,
                                                self._load_contents_cb, None)
@@ -920,11 +923,14 @@ class File(GObject.Object):
                 self.path = file.get_parent().get_uri()
                 self.base_path = "/"
 
-            file_info = file.query_info("standard",
-                                        Gio.FileQueryInfoFlags.NONE,
-                                        None)
-            self.title = file_info.get_attribute_as_string(
-                "standard::display-name")
+            try:
+                file_info = file.query_info("standard",
+                                            Gio.FileQueryInfoFlags.NONE,
+                                            None)
+                self.title = file_info.get_attribute_as_string(
+                    "standard::display-name")
+            except GLib.GError:
+                self.title = file.get_basename()
         else:
             self.title = _("New File")
             self.base_path = "/"
