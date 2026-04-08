@@ -10,15 +10,21 @@
       <class name="apostrophe-window" />
     </style>
     <property name="content">
-      <object class="GtkOverlay" id="AppOverlay">
-        <property name="name">FullscreenOverlay</property>
-        <property name="child">
-          <object class="ApostrophePanels" id="panels">
-            <property name="hexpand">true</property>
-            <property name="content">
-              <object class="Editor" id="editor">
-                <property name="name">editor</property>
-                <property name="top-margin" bind-source="ApostropheWindow" bind-property="topbars-height" />
+      <object class="AdwOverlaySplitView" id="split_view">
+        <property name="sidebar-position">start</property>
+        <property name="sidebar">
+          <object class="OutlineView" id="outline_view"/>
+        </property>
+        <property name="content">
+          <object class="GtkOverlay" id="AppOverlay">
+            <property name="name">FullscreenOverlay</property>
+            <property name="child">
+              <object class="ApostrophePanels" id="panels">
+                <property name="hexpand">true</property>
+                <property name="content">
+                  <object class="Editor" id="editor">
+                    <property name="name">editor</property>
+                    <property name="top-margin" bind-source="ApostropheWindow" bind-property="topbars-height" />
                 <child>
                   <object class="GtkEventControllerFocus">
                     <signal name="leave" handler="reveal_headerbar_bottombar" swapped="no" />
@@ -249,5 +255,7 @@ If you're unsure about the contents of this file, open it in the Restricted Prev
         </child>
       </object>
     </property>
+  </object>
+  </property>
   </template>
 </interface>
