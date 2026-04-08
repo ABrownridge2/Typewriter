@@ -57,8 +57,6 @@ class OutlineView(Adw.Bin):
 
     def _on_factory_setup(self, factory, list_item):
         label = Gtk.Label(xalign=0)
-        # label.set_ellipsize(Gtk.PangoEllipsizeMode.END)
-        # label.set_ellipsize(Gtk.ShortcutLabel)
         list_item.set_child(label)
 
     def _on_factory_bind(self, factory, list_item):
@@ -87,7 +85,6 @@ class OutlineView(Adw.Bin):
 
     def update(self, *args):
         if not self.text_view:
-            LOGGER.info("No text view set for outline view, skipping update")
             return
 
         buffer = self.text_view.get_buffer()
