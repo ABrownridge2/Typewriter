@@ -9,6 +9,7 @@ data/ui/Export.ui
 data/ui/HeaderbarNarrow.ui
 data/ui/Headerbar.ui
 data/ui/InlinePreviewPopover.ui
+data/ui/OutlineView.ui
 data/ui/Preferences.ui
 data/ui/PreviewLayoutSwitcher.ui
 data/ui/Recents.ui

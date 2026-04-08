@@ -1,10 +1,9 @@
 # Trần Ngọc Quân <vnwildman@gmail.com>, 2022.
-
 msgid ""
 msgstr ""
 "Project-Id-Version: Apostrophe main\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/apostrophe/issues\n"
-"POT-Creation-Date: 2022-05-05 09:45+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-08 14:28+0200\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Trần Ngọc Quân <vnwildman@gmail.com>\n"
 "Language-Team: Vietnamese <gnome-vi-list@gnome.org>\n"
@@ -15,149 +14,59 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Gtranslator 3.38.0\n"
 
-#: data/org.gnome.gitlab.somas.Apostrophe.desktop.in.in:3
-#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:5
+#: data/org.gnome.gitlab.somas.Apostrophe.desktop.in.in:2
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:4
 msgid "Apostrophe"
 msgstr "Apostrophe"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! Do NOT translate "uberwriter" or "apostrophe"! The list MUST also end with a semicolon!
-#: data/org.gnome.gitlab.somas.Apostrophe.desktop.in.in:5
+#: data/org.gnome.gitlab.somas.Apostrophe.desktop.in.in:4
 msgid "uberwriter;UberWriter;apostrophe;markdown;editor;text;write;"
 msgstr ""
-"uberwriter;UberWriter;apostrophe;markdown;editor;text;write;sửa;sua;văn bản;"
-"van ban;viết;viet;"
+"uberwriter;UberWriter;apostrophe;markdown;editor;text;write;sửa;sua;văn "
+"bản;van ban;viết;viet;"
 
-#: data/org.gnome.gitlab.somas.Apostrophe.desktop.in.in:6
+#: data/org.gnome.gitlab.somas.Apostrophe.desktop.in.in:5
 msgid "Apostrophe, an elegant, distraction-free markdown editor"
 msgstr "Apostrophe, một bộ chỉnh sửa markdown tao nhã và không sao nhãng"
 
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:29
-msgid "Color scheme"
-msgstr "Lược đồ màu"
+#: data/org.gnome.gitlab.somas.Apostrophe.desktop.in.in:18
+msgid "New Window"
+msgstr "Cửa sổ mới"
 
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:30
-msgid "Use the color scheme in the application's UI and in the text area."
-msgstr "Dùng lược đồ màu trong UI của ứng dụng và trong khu vực văn bản."
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:36
-#: data/ui/Preferences.ui:23 data/ui/Preferences.ui:24
-msgid "Check spelling while typing"
-msgstr "Kiểm tra chính tả khi đang gõ"
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:37
-msgid "Enable or disable spellchecking."
-msgstr "Bật hay tắt kiểm tra chính tả."
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:43
-msgid "Synchronize editor/preview scrolling"
-msgstr "Đồng bộ cuộn giữ ô sửa và ô xem trước"
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:44
-msgid "Keep the editor and preview scroll positions in sync."
-msgstr "Gữi cho phần soạn thảo và xem trước được đồng bộ vị trí cuộn."
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:50
-#: data/ui/Preferences.ui:90
-msgid "Input format"
-msgstr "Định dạng đầu vào"
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:51
-msgid "Input format to use when previewing and exporting using Pandoc."
-msgstr "Định dạng đầu vào được dùng khi xem thử và xuất ra sử dụng Pandoc."
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:57
-msgid "Autohide Headerbar"
-msgstr "Tự động ẩn thanh tiêu đề"
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:58
-msgid "Hide the header and status bars when typing."
-msgstr "Ẩn thanh tiêu đề và trạng thái khi đang gõ."
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:64
-msgid "Open file base path"
-msgstr "Mở đường dẫn cơ sở tập tin"
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:65
-msgid "Open file paths of the current session"
-msgstr "Mở các đường dẫn tập tin của phiên làm việc hiện tại"
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:71
-msgid "Default statistic"
-msgstr "Thống kê mặc định"
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:72
-msgid "Which statistic is shown on the main window."
-msgstr "Thông tin thống kê nào sẽ được hiển thị trên cửa sổ chính."
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:78
-msgid "Characters per line"
-msgstr "Ký tự trên mỗi dòng"
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:79
-msgid "Maximum number of characters per line within the editor."
-msgstr "Số lượng ký tự tối đa trên mỗi dòng ở trong trình soạn thảo."
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:85
-#: data/ui/Headerbar.ui:250
-msgid "Hemingway Mode"
-msgstr "Chế độ Hemingway"
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:86
-msgid "Whether the user can delete text or not."
-msgstr "Người dùng có thể xóa văn bản hay không."
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:92
-msgid "Preview mode"
-msgstr "Chế độ xem trước"
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:93
-msgid "How to display the preview."
-msgstr "Cách hiển xem trước như thế nào."
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:99
-msgid "Preview active"
-msgstr "Xem thử hoạt động"
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:100
-msgid "Whether showing of preview is active when launching a new window."
-msgstr ""
-"Có nên hiển thị xem trước là tích cực khi khởi chạy một cửa sổ mới hay không."
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:106
-msgid "Text size"
-msgstr "Kích cỡ chữ"
-
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:107
-msgid "Preferred relative size for the text."
-msgstr "Kích cỡ tương đối ưu thích dành cho chữ."
-
-#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:6
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:5
 msgid "Edit Markdown in style"
 msgstr "Sửa Markdown trong kiểu dáng"
 
-#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:8
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:9
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:11
+msgid "Manuel Genovés"
+msgstr ""
+
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:14
 msgid "Focus on your writing with a clean, distraction-free markdown editor."
 msgstr ""
 "Chú tâm vào việc viết lách của bạn bằng một bộ biên soạn markdown sạch sẽ và "
 "không sao nhãng."
 
-#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:9
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:15
 msgid "Features:"
 msgstr "Các tính năng:"
 
-#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:11
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:17
 msgid "An UI tailored to comfortable writing"
 msgstr "Giao diện người dùng được may đo để việc viết lách trở nên dễ chịu"
 
-#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:12
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:18
 msgid "A distraction-free mode"
 msgstr "Một chế độ không sao nhãng"
 
-#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:13
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:19
 msgid "Dark, light and sepia themes"
 msgstr "Chủ đề tối, sáng và nâu"
 
-#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:14
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:20
 msgid ""
 "Everything you expect from a text editor, such as spellchecking or document "
 "statistics"
@@ -165,11 +74,11 @@ msgstr ""
 "Có mọi thứ bạn mong chờ từ trình soạn thảo văn bản, như là kiểm tra chính tả "
 "hay thống kê tài liệu"
 
-#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:15
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:21
 msgid "Live preview of what you write"
 msgstr "Xem thử trực tiếp những gì bạn đang viết"
 
-#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:16
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:22
 msgid ""
 "Export to all kind of formats: PDF, Word/Libreoffice, LaTeX, or even HTML "
 "slideshows"
@@ -177,308 +86,543 @@ msgstr ""
 "Xuất ra nhiều định dạng khác nhau: PDF, Word/Libreoffice, LaTeX, hay thậm "
 "chí là trình diễn định dạng HTML"
 
-#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:41
-msgid "Manuel G., Wolf V."
-msgstr "Manuel G., Wolf V."
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:55
+msgid "Main window"
+msgstr ""
 
-#: data/ui/About.ui.in:12
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:59
+msgid "Main window in dark mode"
+msgstr ""
+
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:63
+msgid "Inserting a table with the help of the toolbar"
+msgstr ""
+
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:67
+msgid "The preview lets you see a live rendered version of your document"
+msgstr ""
+
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:71
+msgid "The focus mode allow for a more distraction-free experience"
+msgstr ""
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:47
+msgid "Color scheme"
+msgstr "Lược đồ màu"
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:48
+msgid "Use the color scheme in the application's UI and in the text area."
+msgstr "Dùng lược đồ màu trong UI của ứng dụng và trong khu vực văn bản."
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:54
+msgid "Check spelling while typing"
+msgstr "Kiểm tra chính tả khi đang gõ"
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:55
+msgid "Enable or disable spellchecking."
+msgstr "Bật hay tắt kiểm tra chính tả."
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:61
+msgid "Synchronize editor/preview scrolling"
+msgstr "Đồng bộ cuộn giữ ô sửa và ô xem trước"
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:62
+msgid "Keep the editor and preview scroll positions in sync."
+msgstr "Gữi cho phần soạn thảo và xem trước được đồng bộ vị trí cuộn."
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:68
+msgid "Input format"
+msgstr "Định dạng đầu vào"
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:69
+msgid "Input format to use when previewing and exporting using Pandoc."
+msgstr "Định dạng đầu vào được dùng khi xem thử và xuất ra sử dụng Pandoc."
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:75
+msgid "Autohide Headerbar"
+msgstr "Tự động ẩn thanh tiêu đề"
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:76
+msgid "Hide the header and status bars when typing."
+msgstr "Ẩn thanh tiêu đề và trạng thái khi đang gõ."
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:82
+msgid "Default statistic"
+msgstr "Thống kê mặc định"
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:83
+msgid "Which statistic is shown on the main window."
+msgstr "Thông tin thống kê nào sẽ được hiển thị trên cửa sổ chính."
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:89
+msgid "Characters per line"
+msgstr "Ký tự trên mỗi dòng"
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:90
+msgid "Maximum number of characters per line within the editor."
+msgstr "Số lượng ký tự tối đa trên mỗi dòng ở trong trình soạn thảo."
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:96
+#: data/ui/AboutHemingway.ui:6
+msgid "Hemingway Mode"
+msgstr "Chế độ Hemingway"
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:97
+msgid "Whether the user can delete text or not."
+msgstr "Người dùng có thể xóa văn bản hay không."
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:103
+#, fuzzy
+msgid "Hemingway Toast Count"
+msgstr "Chế độ Hemingway"
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:104
+msgid "Number of times the Hemingway Toast has been shown"
+msgstr ""
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:110
+msgid "Preview mode"
+msgstr "Chế độ xem trước"
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:111
+msgid "How to display the preview."
+msgstr "Cách hiển xem trước như thế nào."
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:117
+#: data/ui/Preferences.ui:64
+#, fuzzy
+msgid "Preview Security"
+msgstr "Xem thử hoạt động"
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:118
+msgid "Security policy to apply when rendering files."
+msgstr ""
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:124
+msgid "Preview active"
+msgstr "Xem thử hoạt động"
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:125
+msgid "Whether showing of preview is active when launching a new window."
+msgstr ""
+"Có nên hiển thị xem trước là tích cực khi khởi chạy một cửa sổ mới hay không."
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:131
+msgid "Text size"
+msgstr "Kích cỡ chữ"
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:132
+msgid "Preferred relative size for the text."
+msgstr "Kích cỡ tương đối ưu thích dành cho chữ."
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:138
+msgid "Toolbar"
+msgstr ""
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:139
+#, fuzzy
+msgid "Whether the toolbar is shown or not."
+msgstr "Người dùng có thể xóa văn bản hay không."
+
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:145
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:146
+msgid "Number of seconds between autosaves"
+msgstr ""
+
+#: data/ui/About.ui.in:9
 msgid "Copyright (C) 2022, Manuel G., Wolf V."
 msgstr "Bản quyền (C) 2022, Manuel G., Wolf V."
 
-#: data/ui/About.ui.in:14
-msgid "Apostrophe website"
-msgstr "Trang thông tin điện tử Apostrophe"
-
 #. Put your name in here, like this:
 #. Manuel Genovés <manuel.genoves@gmail.com>
-#: data/ui/About.ui.in:20
+#: data/ui/About.ui.in:17
 msgid "translator-credits"
 msgstr "Nhóm Việt hóa GNOME <gnome-vi-list@gnome.org>"
 
-#: data/ui/About.ui.in:65
-msgid "Donations:"
-msgstr "Quyên góp:"
+#: data/ui/AboutHemingway.ui:7
+msgid ""
+"The Hemingway Mode mimics the experience of writing on a typewriter, not "
+"allowing you to delete any text or doing any kind of editing. \n"
+"\n"
+"Only being able to move forward may be frustrating, but can be an "
+"interesting exercise for improving your writing skills, gaining focus or "
+"facing the task on hand with a different mindset.\n"
+"  "
+msgstr ""
 
-#: data/ui/About.ui.in:74
-msgid "Paypal"
-msgstr "Paypal"
+#: data/ui/AboutHemingway.ui:13
+msgid "_Close"
+msgstr ""
 
-#: data/ui/About.ui.in:105
-msgid "Help to translate:"
-msgstr "Hỗ trợ dịch:"
+#: data/ui/DetailedError.ui:4
+msgid "Error Details"
+msgstr ""
 
-#: data/ui/About.ui.in:114
-msgid "Damned Lies"
-msgstr "Damned Lies"
+#: data/ui/DetailedError.ui:29
+msgid "Apostrophe experienced an error"
+msgstr ""
 
-#: data/ui/Export.ui:46 apostrophe/export_dialog.py:133
-#: apostrophe/export_dialog.py:324 apostrophe/export_dialog.py:329
-#: apostrophe/main_window.py:330 apostrophe/main_window.py:423
-#: apostrophe/main_window.py:508
-msgid "Cancel"
-msgstr "Hủy bỏ"
+#: data/ui/DetailedError.ui:40
+msgid "Error Message"
+msgstr ""
 
-#: data/ui/Export.ui:61 apostrophe/export_dialog.py:128
+#: data/ui/DetailedError.ui:53
+msgid "Copy Error Message"
+msgstr ""
+
+#: data/ui/DetailedError.ui:94
+msgid "Report _Issue"
+msgstr ""
+
+#: data/ui/Export.ui:21
+msgid "Formats"
+msgstr ""
+
+#: data/ui/Export.ui:67 apostrophe/export_dialog.py:117
 #: apostrophe/export_dialog.py:323 apostrophe/export_dialog.py:327
 msgid "Export"
 msgstr "Xuất ra"
 
-#: data/ui/Export.ui:153
+#: data/ui/Export.ui:86
+#, fuzzy
+msgid "Options"
+msgstr "Tùy chọn HTML"
+
+#: data/ui/Export.ui:89
 msgid "Standalone"
 msgstr "Độc lập"
 
-#: data/ui/Export.ui:155
+#: data/ui/Export.ui:90
 msgid ""
 "Use a header and footer to include things like stylesheets and meta "
 "information"
 msgstr ""
 "Sử dụng header hoặc footer để thêm vào giao diện hoặc các thông tin bổ sung"
 
-#: data/ui/Export.ui:170
+#: data/ui/Export.ui:96
+msgid "Relative to Absolute"
+msgstr ""
+
+#: data/ui/Export.ui:97
+msgid "Replace relative path with absolute for images and links"
+msgstr ""
+
+#: data/ui/Export.ui:103
 msgid "Table of Contents"
 msgstr "Danh sách nội dung"
 
-#: data/ui/Export.ui:186
+#: data/ui/Export.ui:109
 msgid "Number Sections"
 msgstr "Phần số"
 
-#: data/ui/Export.ui:210 data/ui/Export.ui:216
+#: data/ui/Export.ui:119 data/ui/Export.ui:122 data/ui/Export.ui:133
+#: data/ui/Export.ui:137
 msgid "Page Size"
 msgstr "Cỡ trang"
 
-#: data/ui/Export.ui:235
+#: data/ui/Export.ui:148
 msgid "HTML Options"
 msgstr "Tùy chọn HTML"
 
-#: data/ui/Export.ui:241
-msgid "Self-contained"
+#: data/ui/Export.ui:151
+#, fuzzy
+msgid "Self-Contained"
 msgstr "Tự-chứa"
 
-#: data/ui/Export.ui:243
+#: data/ui/Export.ui:152
 msgid "Produces an HTML file with no external dependencies"
 msgstr "Tạo ra một tập tin HTML mà không cần các phần phục thuộc bên ngoài"
 
-#: data/ui/Export.ui:259
-msgid "CSS File"
-msgstr "Tệp CSS"
-
-#: data/ui/Export.ui:264
-msgid "Select CSS file"
-msgstr "Chọn tập tin CSS"
-
-#: data/ui/Export.ui:285
+#: data/ui/Export.ui:161
 msgid "Syntax Highlighting"
 msgstr "Tô sáng cú pháp"
 
-#: data/ui/Export.ui:300
-msgid "Highlight style"
+#: data/ui/Export.ui:164
+#, fuzzy
+msgid "Use Syntax Highlighting"
+msgstr "Tô sáng cú pháp"
+
+#: data/ui/Export.ui:169
+#, fuzzy
+msgid "Highlight Style"
 msgstr "Kiểu tô sáng"
 
-#: data/ui/Export.ui:321
+#: data/ui/Export.ui:182
 msgid "Presentation"
 msgstr "Trình diễn"
 
-#: data/ui/Export.ui:327
-msgid "Incremental bullets"
+#: data/ui/Export.ui:185
+#, fuzzy
+msgid "Incremental Bullets"
 msgstr "Tăng gạch đầu dòng"
 
-#: data/ui/Export.ui:329
+#: data/ui/Export.ui:186
 msgid "Show one bullet point after another in a slideshow"
 msgstr "Hiển thị hết dấu đầu dòng này đến dấu đầu dòng khác trong trình chiếu"
 
-#: data/ui/Headerbar.ui:57
-msgid "New"
-msgstr "Mới"
-
-#: data/ui/Headerbar.ui:67 apostrophe/main_window.py:422
-msgid "Open"
-msgstr "Mở"
-
-#: data/ui/Headerbar.ui:90 apostrophe/main_window.py:329
-msgid "Save"
-msgstr "Lưu"
-
-#: data/ui/Headerbar.ui:102
-msgid "Save as…"
-msgstr "Lưu thành…"
-
-#: data/ui/Headerbar.ui:140
-msgid "Menu"
+#: data/ui/HeaderbarNarrow.ui:32 data/ui/Headerbar.ui:52
+#, fuzzy
+msgid "Main Menu"
 msgstr "Trình đơn"
 
-#: data/ui/Headerbar.ui:166
-msgid "Find"
-msgstr "Tìm kiếm"
+#: data/ui/HeaderbarNarrow.ui:57 data/ui/Headerbar.ui:17
+#: apostrophe/main_window.py:898 apostrophe/main_window.py:913
+msgid "New File"
+msgstr "Tập tin mới"
 
-#: data/ui/Headerbar.ui:225
-msgid "New Window"
-msgstr "Cửa sổ mới"
+#: data/ui/HeaderbarNarrow.ui:61 data/ui/Headerbar.ui:24
+#, fuzzy
+msgid "_Open"
+msgstr "Mở"
 
-#: data/ui/Headerbar.ui:264
-msgid "Focus Mode"
-msgstr "Chế độ tập trung"
+#: data/ui/HeaderbarNarrow.ui:65 data/ui/HeaderbarNarrow.ui:69
+#: data/ui/Headerbar.ui:33
+#, fuzzy
+msgid "_Save"
+msgstr "Lưu"
 
-#: data/ui/Headerbar.ui:289
-msgid "Find and Replace"
-msgstr "Tìm và thay thế"
-
-#: data/ui/Headerbar.ui:314
-msgid "Preferences"
-msgstr "Tùy chọn"
-
-#: data/ui/Headerbar.ui:339
-msgid "Open Tutorial"
-msgstr "Mở hướng dẫn"
-
-#: data/ui/Headerbar.ui:353
-msgid "Keyboard Shortcuts"
-msgstr "Phím tắt"
-
-#: data/ui/Headerbar.ui:367
-msgid "About Apostrophe"
-msgstr "Giới thiệu về Apostrophe"
-
-#: data/ui/Headerbar.ui:395
-msgid "Save As…"
+#: data/ui/HeaderbarNarrow.ui:73 data/ui/Headerbar.ui:128
+#, fuzzy
+msgid "_Save As..."
 msgstr "Lưu thành…"
 
-#: data/ui/Headerbar.ui:476
-msgid "Advanced Export…"
+#: data/ui/HeaderbarNarrow.ui:96 data/ui/Headerbar.ui:151
+#, fuzzy
+msgid "Advanced _Export…"
 msgstr "Xuất cấp cao…"
 
-#: data/ui/Headerbar.ui:501
-msgid "Copy HTML"
+#: data/ui/HeaderbarNarrow.ui:102 data/ui/Headerbar.ui:157
+#, fuzzy
+msgid "_Copy HTML"
 msgstr "Chép HTML"
 
-#: data/ui/Preferences.ui:40
-msgid "Autohide headerbar"
+#: data/ui/HeaderbarNarrow.ui:110 data/ui/Headerbar.ui:86
+#, fuzzy
+msgid "_Hemingway Mode"
+msgstr "Chế độ Hemingway"
+
+#: data/ui/HeaderbarNarrow.ui:114 data/ui/Headerbar.ui:90
+#, fuzzy
+msgid "_Focus Mode"
+msgstr "Chế độ tập trung"
+
+#: data/ui/HeaderbarNarrow.ui:120 data/ui/Headerbar.ui:63
+msgid "Search in the File"
+msgstr ""
+
+#: data/ui/HeaderbarNarrow.ui:124 data/ui/Headerbar.ui:96
+#, fuzzy
+msgid "Find and _Replace"
+msgstr "Tìm và thay thế"
+
+#: data/ui/HeaderbarNarrow.ui:130 data/ui/Headerbar.ui:102
+#, fuzzy
+msgid "_Preferences"
+msgstr "Tùy chọn"
+
+#: data/ui/HeaderbarNarrow.ui:136 data/ui/Headerbar.ui:108
+#, fuzzy
+msgid "Open _Tutorial"
+msgstr "Mở hướng dẫn"
+
+#: data/ui/HeaderbarNarrow.ui:141 data/ui/Headerbar.ui:113
+#, fuzzy
+msgid "_Keyboard Shortcuts"
+msgstr "Phím tắt"
+
+#: data/ui/HeaderbarNarrow.ui:145 data/ui/Headerbar.ui:117
+#, fuzzy
+msgid "_About Apostrophe"
+msgstr "Giới thiệu về Apostrophe"
+
+#: data/ui/Headerbar.ui:10
+msgid "Show Outline"
+msgstr ""
+
+#: data/ui/Headerbar.ui:27
+#, fuzzy
+msgid "Open Markdown File"
+msgstr "Các tập tin Markdown"
+
+#: data/ui/Headerbar.ui:36
+#, fuzzy
+msgid "Save Markdown File"
+msgstr "Các tập tin Markdown"
+
+#: data/ui/InlinePreviewPopover.ui:42
+#, fuzzy
+msgid "Not Found"
+msgstr "Không tìm thấy kết quả nào"
+
+#: data/ui/OutlineView.ui:19
+msgid "Outline"
+msgstr ""
+
+#: data/ui/Preferences.ui:12 data/ui/Preferences.ui:13
+#, fuzzy
+msgid "Check Spelling"
+msgstr "Kiểm tra chính tả khi đang gõ"
+
+#: data/ui/Preferences.ui:18
+#, fuzzy
+msgid "Auto-Hide Header Bar"
 msgstr "Tự động ẩn thanh tiêu đề"
 
-#: data/ui/Preferences.ui:41
-msgid "Autohide header and statusbars while typing"
+#: data/ui/Preferences.ui:19
+#, fuzzy
+msgid "Auto-hide header and status bars while typing"
 msgstr "Tự động ẩn thanh tiêu đề và thanh trạng thái khi đang gõ"
 
-#: data/ui/Preferences.ui:57
-msgid "Use bigger text"
-msgstr "Dùng chữ lớn hơn"
+#: data/ui/Preferences.ui:24
+msgid "Large Text"
+msgstr ""
 
-#: data/ui/Preferences.ui:58
+#: data/ui/Preferences.ui:25
 msgid "Reduce the margins width and increase the text size when possible"
 msgstr "Giảm độ rộng lề và gia tăng cỡ chữ khi có thể"
 
-#: data/ui/Preferences.ui:72
-msgid "Restore session"
+#: data/ui/Preferences.ui:31
+#, fuzzy
+msgid "Restore Session"
 msgstr "Phục hồi phiên làm việc"
 
-#: data/ui/Preferences.ui:73
+#: data/ui/Preferences.ui:32
 msgid "Return to your previous session when Apostrophe is started"
 msgstr ""
 "Quay trở lại dùng phiên làm việc trước của bạn khi Apostrophe được khởi chạy"
 
-#: data/ui/Preferences.ui:91
+#: data/ui/Preferences.ui:37
+#, fuzzy
+msgid "Input Format"
+msgstr "Định dạng đầu vào"
+
+#: data/ui/Preferences.ui:38
 msgid "Flavor of markdown Apostrophe will use"
 msgstr "Biến thể markdown Apostrophe sẽ sử dụng"
 
-#: data/ui/Preferences.ui:100
-msgid "Markdown flavor documentation"
+#: data/ui/Preferences.ui:47
+#, fuzzy
+msgid "Markdown Flavor Documentation"
 msgstr "Tài liệu biến thể Markdown"
 
-#: data/ui/PreviewLayoutSwitcher.ui:10 apostrophe/preview_renderer.py:210
+#: data/ui/Preferences.ui:65
+msgid "Desired level of security when rendering the preview"
+msgstr ""
+
+#: data/ui/PreviewLayoutSwitcher.ui:7 apostrophe/preview_handler.py:212
+#: apostrophe/preview_window.py:32
 msgid "Preview"
 msgstr "Xem trước"
 
-#: data/ui/PreviewLayoutSwitcher.ui:32
+#: data/ui/PreviewLayoutSwitcher.ui:24
 msgid "Screen Layout"
 msgstr "Bố cục màn hình"
 
-#: data/ui/Recents.ui:60
+#: data/ui/Recents.ui:39
 msgid "No Recent Documents"
 msgstr "Không có tài liệu mới dùng nào"
 
-#: data/ui/Recents.ui:88
+#: data/ui/Recents.ui:63
 msgid "No Results Found"
 msgstr "Không tìm thấy kết quả nào"
 
-#: data/ui/SearchBar.ui:50
+#: data/ui/SearchBar.ui:29
 msgid "Previous Match"
 msgstr "Kết quả phù hợp trước"
 
-#: data/ui/SearchBar.ui:63
+#: data/ui/SearchBar.ui:39
 msgid "Next Match"
 msgstr "Kết quả phù hợp tiếp"
 
 #. Translators: This indicates case sensitivity, so it should be the first vowel of the language in lowercase and uppercase
-#: data/ui/SearchBar.ui:85
+#: data/ui/SearchBar.ui:55
 msgid "aA"
 msgstr "aA"
 
-#: data/ui/SearchBar.ui:89
+#: data/ui/SearchBar.ui:58
 msgid "Case Sensitive"
 msgstr "Phân biệt HOA/thường"
 
-#: data/ui/SearchBar.ui:99
+#: data/ui/SearchBar.ui:66
 msgid "Regular Expression"
 msgstr "Biểu thức chính quy"
 
-#: data/ui/SearchBar.ui:111 data/ui/SearchBar.ui:165
+#: data/ui/SearchBar.ui:73 data/ui/SearchBar.ui:111
 msgid "Replace"
 msgstr "Thay thế"
 
-#: data/ui/SearchBar.ui:175
+#: data/ui/SearchBar.ui:120
 msgid "Replace All"
 msgstr "Thay thế tất cả"
 
-#: data/ui/Shortcuts.ui:13
+#: data/ui/Shortcuts.ui:11
 msgctxt "shortcut window"
 msgid "General"
 msgstr "Chung"
 
-#: data/ui/Shortcuts.ui:17
+#: data/ui/Shortcuts.ui:14
 msgctxt "shortcut window"
 msgid "New"
 msgstr "Mới"
 
-#: data/ui/Shortcuts.ui:24
+#: data/ui/Shortcuts.ui:20
 msgctxt "shortcut window"
 msgid "Open"
 msgstr "Mở"
 
-#: data/ui/Shortcuts.ui:31
+#: data/ui/Shortcuts.ui:26
 msgctxt "shortcut window"
 msgid "Save"
 msgstr "Lưu"
 
-#: data/ui/Shortcuts.ui:38
+#: data/ui/Shortcuts.ui:32
+#, fuzzy
 msgctxt "shortcut window"
-msgid "Save as"
+msgid "Save As"
 msgstr "Lưu thành"
 
-#: data/ui/Shortcuts.ui:45
+#: data/ui/Shortcuts.ui:38
+#, fuzzy
 msgctxt "shortcut window"
-msgid "Close document"
+msgid "Close Document"
 msgstr "Đóng tài liệu"
 
-#: data/ui/Shortcuts.ui:52
+#: data/ui/Shortcuts.ui:44
+#, fuzzy
 msgctxt "shortcut window"
-msgid "Quit application"
+msgid "Show Preferences"
+msgstr "Tùy chọn"
+
+#: data/ui/Shortcuts.ui:50
+#, fuzzy
+msgctxt "shortcut window"
+msgid "Keyboard Shortcuts"
+msgstr "Phím tắt"
+
+#: data/ui/Shortcuts.ui:56
+#, fuzzy
+msgctxt "shortcut window"
+msgid "Quit Application"
 msgstr "Thoát khỏi ứng dụng"
 
-#: data/ui/Shortcuts.ui:61
+#: data/ui/Shortcuts.ui:64
 msgctxt "shortcut window"
 msgid "Modes"
 msgstr "Chế độ"
 
-#: data/ui/Shortcuts.ui:65
+#: data/ui/Shortcuts.ui:67
+#, fuzzy
 msgctxt "shortcut window"
-msgid "Focus mode"
+msgid "Focus Mode"
 msgstr "Chế độ tập trung"
 
-#: data/ui/Shortcuts.ui:72
+#: data/ui/Shortcuts.ui:73
+#, fuzzy
 msgctxt "shortcut window"
-msgid "Hemingway mode"
+msgid "Hemingway Mode"
 msgstr "Chế độ Hemingway"
 
-#: data/ui/Shortcuts.ui:79
+#: data/ui/Shortcuts.ui:80
 msgctxt "shortcut window"
 msgid "Preview"
 msgstr "Xem trước"
@@ -488,29 +632,37 @@ msgctxt "shortcut window"
 msgid "Fullscreen"
 msgstr "Toàn màn hình"
 
-#: data/ui/Shortcuts.ui:95 data/ui/Shortcuts.ui:99
+#: data/ui/Shortcuts.ui:94 data/ui/Shortcuts.ui:97
 msgctxt "shortcut window"
 msgid "Find"
 msgstr "Tìm kiếm"
 
-#: data/ui/Shortcuts.ui:106
+#: data/ui/Shortcuts.ui:103
+#, fuzzy
 msgctxt "shortcut window"
-msgid "Find and replace"
+msgid "Find and Replace"
 msgstr "Tìm và thay thế"
 
-#: data/ui/Shortcuts.ui:115
+#: data/ui/Shortcuts.ui:111
 msgctxt "shortcut window"
 msgid "Markdown"
 msgstr "Markdown"
 
-#: data/ui/Shortcuts.ui:119
+#: data/ui/Shortcuts.ui:114
 msgctxt "shortcut window"
 msgid "Separator"
 msgstr "Dấu phân sách"
 
-#: data/ui/Shortcuts.ui:126
+#: data/ui/Shortcuts.ui:120
+#, fuzzy
 msgctxt "shortcut window"
-msgid "List item"
+msgid "Header"
+msgstr "Đầu trang"
+
+#: data/ui/Shortcuts.ui:126
+#, fuzzy
+msgctxt "shortcut window"
+msgid "List Item"
 msgstr "Liệt kê mục"
 
 #: data/ui/Shortcuts.ui:133
@@ -518,87 +670,272 @@ msgctxt "shortcut window"
 msgid "Italic"
 msgstr "Chữ in ngiêng"
 
-#: data/ui/Shortcuts.ui:140
+#: data/ui/Shortcuts.ui:139
 msgctxt "shortcut window"
 msgid "Bold"
 msgstr "Chữ in đậm"
 
-#: data/ui/Shortcuts.ui:147
+#: data/ui/Shortcuts.ui:145
 msgctxt "shortcut window"
 msgid "Strikeout"
 msgstr "Gạch ngang"
 
-#: data/ui/Shortcuts.ui:156
+#: data/ui/Shortcuts.ui:153
+#, fuzzy
 msgctxt "shortcut window"
-msgid "Copy and paste"
+msgid "Copy and Paste"
 msgstr "Chép và Dán"
 
-#: data/ui/Shortcuts.ui:160
+#: data/ui/Shortcuts.ui:156
+#, fuzzy
 msgctxt "shortcut window"
-msgid "Copy selected text to clipboard"
-msgstr "Chép chữ đã chọn vào clipboard"
+msgid "Copy"
+msgstr "Chép HTML"
 
-#: data/ui/Shortcuts.ui:167
+#: data/ui/Shortcuts.ui:162
 msgctxt "shortcut window"
-msgid "Cut selected text to clipboard"
-msgstr "Cắt chữ đã chọn vào clipboard"
+msgid "Cut"
+msgstr ""
 
-#: data/ui/Shortcuts.ui:174
+#: data/ui/Shortcuts.ui:168
 msgctxt "shortcut window"
-msgid "Paste selected text from clipboard"
-msgstr "Dán chữ đã chọn từ clipboard"
+msgid "Paste"
+msgstr ""
 
-#: data/ui/Shortcuts.ui:183
+#: data/ui/Shortcuts.ui:176
+#, fuzzy
 msgctxt "shortcut window"
-msgid "Undo and redo"
+msgid "Undo and Redo"
 msgstr "Hoàn tác và Redo"
 
-#: data/ui/Shortcuts.ui:187
+#: data/ui/Shortcuts.ui:179
+#, fuzzy
 msgctxt "shortcut window"
-msgid "Undo previous command"
+msgid "Undo Previous Command"
 msgstr "Hoàn lại lệnh trước đó"
 
-#: data/ui/Shortcuts.ui:194
+#: data/ui/Shortcuts.ui:185
+#, fuzzy
 msgctxt "shortcut window"
-msgid "Redo previous command"
+msgid "Redo Previous Command"
 msgstr "Làm lại lệnh trước đó"
 
-#: data/ui/Shortcuts.ui:203
+#: data/ui/Shortcuts.ui:193
 msgctxt "shortcut window"
 msgid "Selection"
 msgstr "Lựa chọn"
 
-#: data/ui/Shortcuts.ui:207
+#: data/ui/Shortcuts.ui:196
+#, fuzzy
 msgctxt "shortcut window"
-msgid "Select all text"
+msgid "Select All Text"
 msgstr "Chọn hết văn bản"
 
-#: data/ui/ThemeSwitcher.ui:22
-msgid "Use System Colors"
-msgstr "Dùng các màu của hệ thống"
-
-#: data/ui/ThemeSwitcher.ui:51
-msgid "Use Light Colors"
-msgstr "Sử dụng màu sáng"
-
-#: data/ui/ThemeSwitcher.ui:80
-msgid "Use Sepia Colors"
-msgstr "Sử dụng màu Nâu đen"
-
-#: data/ui/ThemeSwitcher.ui:109
-msgid "Use Dark Colors"
-msgstr "Sử dụng màu tối"
-
-#: data/ui/Window.ui:71
+#: data/ui/Statsbar.ui:21 data/ui/Statsbar.ui:40
 msgid "Show Statistics"
 msgstr "Hiển thị các thống kê"
 
-#: apostrophe/export_dialog.py:131 apostrophe/export_dialog.py:328
+#: data/ui/Statsbar.ui:22
+#, fuzzy
+msgid "0 Words"
+msgstr "{:n} Từ"
+
+#: data/ui/TexliveWarning.ui:25 data/ui/TexliveWarning.ui:79
+msgid "TexLive Required"
+msgstr ""
+
+#: data/ui/TexliveWarning.ui:33
+msgid ""
+"Apostrophe needs the TeXLive extension\n"
+"in order to export PDF or LaTeX files.\n"
+"\n"
+"Install it from Apostrophe's page in Software\n"
+"or by running the following command in a terminal:"
+msgstr ""
+
+#: data/ui/TexliveWarning.ui:53
+#, fuzzy
+msgid "Copy to Clipboard"
+msgstr "Chép chữ đã chọn vào clipboard"
+
+#: data/ui/TexliveWarning.ui:87
+msgid ""
+"Apostrophe needs TeXLive\n"
+"in order to export PDF or LaTeX files.\n"
+"\n"
+"Install it from your distribution repositories."
+msgstr ""
+
+#: data/ui/ThemeSwitcher.ui:17
+msgid "Use System Colors"
+msgstr "Dùng các màu của hệ thống"
+
+#: data/ui/ThemeSwitcher.ui:27
+msgid "Use Light Colors"
+msgstr "Sử dụng màu sáng"
+
+#: data/ui/ThemeSwitcher.ui:37
+msgid "Use Sepia Colors"
+msgstr "Sử dụng màu Nâu đen"
+
+#: data/ui/ThemeSwitcher.ui:47
+msgid "Use Dark Colors"
+msgstr "Sử dụng màu tối"
+
+#: data/ui/ToolbarNarrow.ui:17 data/ui/Toolbar.ui:27
+#, fuzzy
+msgid "Bold"
+msgstr "Chữ in đậm"
+
+#: data/ui/ToolbarNarrow.ui:27 data/ui/Toolbar.ui:37
+#, fuzzy
+msgid "Italic"
+msgstr "Chữ in ngiêng"
+
+#: data/ui/ToolbarNarrow.ui:37 data/ui/Toolbar.ui:47
+#, fuzzy
+msgid "Strikethrough"
+msgstr "chữ bị gạch xóa"
+
+#: data/ui/ToolbarNarrow.ui:47 data/ui/Toolbar.ui:57
+#, fuzzy
+msgid "Heading"
+msgstr "Đầu trang"
+
+#: data/ui/ToolbarNarrow.ui:58
+#, fuzzy
+msgid "List"
+msgstr "Liệt kê mục"
+
+#: data/ui/ToolbarNarrow.ui:69
+msgid "Insert"
+msgstr ""
+
+#: data/ui/ToolbarNarrow.ui:80 data/ui/Toolbar.ui:138
+msgid "Table"
+msgstr ""
+
+#: data/ui/ToolbarNarrow.ui:117
+msgid "Unordered"
+msgstr ""
+
+#: data/ui/ToolbarNarrow.ui:136
+msgid "Ordered"
+msgstr ""
+
+#: data/ui/ToolbarNarrow.ui:155
+msgid "Checklist"
+msgstr ""
+
+#: data/ui/ToolbarNarrow.ui:185 data/ui/Toolbar.ui:98
+msgid "Blockquote"
+msgstr ""
+
+#: data/ui/ToolbarNarrow.ui:204 data/ui/Toolbar.ui:108
+msgid "Code"
+msgstr ""
+
+#: data/ui/ToolbarNarrow.ui:223 data/ui/Toolbar.ui:118
+msgid "Link"
+msgstr ""
+
+#: data/ui/ToolbarNarrow.ui:242 data/ui/Toolbar.ui:128
+#: apostrophe/text_view_format_inserter.py:435
+msgid "Image"
+msgstr ""
+
+#: data/ui/Toolbar.ui:68
+msgid "Unordered List"
+msgstr ""
+
+#: data/ui/Toolbar.ui:78
+msgid "Ordered List"
+msgstr ""
+
+#: data/ui/Toolbar.ui:88
+msgid "Check List"
+msgstr ""
+
+#: data/ui/Window.ui:70
+msgid "This file may be insecure"
+msgstr ""
+
+#: data/ui/Window.ui:71
+msgid ""
+"Previewing files from untrusted sources can be dangerous.\n"
+"If you're unsure about the contents of this file, open it in the Restricted "
+"Preview where javascript and HTML are disabled."
+msgstr ""
+
+#: data/ui/Window.ui:81
+#, fuzzy
+msgid "Load Preview"
+msgstr "Xem trước"
+
+#: data/ui/Window.ui:90
+msgid "Load Restricted Preview"
+msgstr ""
+
+#: data/ui/Window.ui:186
+msgid ""
+"Apostrophe closed unexpectedly. This file has been recovered from an autosave"
+msgstr ""
+
+#: data/ui/Window.ui:202
+msgid "File Has Changed on Disk"
+msgstr ""
+
+#: data/ui/Window.ui:212
+msgid "The file has been changed by another program"
+msgstr ""
+
+#: data/ui/Window.ui:224
+msgid "_Discard Changes and Reload"
+msgstr ""
+
+#: apostrophe/application.py:305
+#, fuzzy
+msgid "Donate"
+msgstr "Quyên góp:"
+
+#: apostrophe/application.py:306
+#, fuzzy
+msgid "Translations"
+msgstr "Quyên góp:"
+
+#: apostrophe/bottombar.py:184
+msgid "Hide Toolbar"
+msgstr ""
+
+#: apostrophe/bottombar.py:186
+msgid "Show Toolbar"
+msgstr ""
+
+#: apostrophe/export_dialog.py:120 apostrophe/export_dialog.py:328
 #, python-format
 msgid "Export to %s"
 msgstr "Xuất thành %s"
 
-#: apostrophe/export_dialog.py:158 apostrophe/export_dialog.py:358
+#: apostrophe/export_dialog.py:122 apostrophe/export_dialog.py:324
+#: apostrophe/export_dialog.py:329 apostrophe/main_window.py:453
+#: apostrophe/main_window.py:539 apostrophe/main_window.py:662
+msgid "Cancel"
+msgstr "Hủy bỏ"
+
+#: apostrophe/export_dialog.py:151
+#, fuzzy
+msgid "Apostrophe experienced an error while trying to export:"
+msgstr ""
+"Có lỗi đã xảy ra khi đang thử xuất ra:\n"
+"\n"
+"{err_msg}"
+
+#: apostrophe/export_dialog.py:230
+#, python-brace-format
+msgid "Export to {}"
+msgstr "Xuất thành {}"
+
+#: apostrophe/export_dialog.py:317
 #, python-brace-format
 msgid ""
 "An error happened while trying to export:\n"
@@ -609,147 +946,318 @@ msgstr ""
 "\n"
 "{err_msg}"
 
-#: apostrophe/export_dialog.py:234
-msgid "Export to {}"
-msgstr "Xuất thành {}"
-
 #: apostrophe/export_dialog.py:324
 msgid "Select folder"
 msgstr "Chọn thư mục"
 
-#: apostrophe/helpers.py:89
+#: apostrophe/helpers.py:83
 msgid "Error"
 msgstr "Lỗi"
+
+#: apostrophe/helpers.py:84
+msgid "Close"
+msgstr ""
 
 #: apostrophe/inhibitor.py:36
 msgid "Unsaved documents"
 msgstr "Tài liệu chưa được ghi lại"
 
-#: apostrophe/inline_preview.py:200
+#: apostrophe/inline_preview.py:303
+msgid "LaTeX not found"
+msgstr ""
+
+#: apostrophe/inline_preview.py:305
 msgid "Formula looks incorrect:"
 msgstr "Công thức trông có vẻ không đúng:"
 
-#: apostrophe/inline_preview.py:239
+#: apostrophe/inline_preview.py:373
 msgid "No matching footnote found"
 msgstr "Không có chú thích phù hợp được tìm thấy"
 
-#: apostrophe/inline_preview.py:259
+#: apostrophe/inline_preview.py:406
 msgid "noun"
 msgstr "danh từ"
 
-#: apostrophe/inline_preview.py:261
+#: apostrophe/inline_preview.py:408
 msgid "verb"
 msgstr "động từ"
 
-#: apostrophe/inline_preview.py:263
+#: apostrophe/inline_preview.py:410
 msgid "adjective"
 msgstr "tính từ"
 
-#: apostrophe/inline_preview.py:265
+#: apostrophe/inline_preview.py:412
 msgid "adverb"
 msgstr "phó từ"
 
-#: apostrophe/main_window.py:326
+#. Hemingway Toast
+#: apostrophe/main_window.py:165
+msgid "Text can't be deleted while on Hemingway mode"
+msgstr ""
+
+#: apostrophe/main_window.py:168
+msgid "Tell me more"
+msgstr ""
+
+#: apostrophe/main_window.py:449
 msgid "Save your File"
 msgstr "Lưu tệp"
 
-#: apostrophe/main_window.py:412
+#: apostrophe/main_window.py:452 apostrophe/main_window.py:664
+msgid "Save"
+msgstr "Lưu"
+
+#: apostrophe/main_window.py:528
 msgid "Markdown Files"
 msgstr "Các tập tin Markdown"
 
-#: apostrophe/main_window.py:416
+#: apostrophe/main_window.py:532
 msgid "Plain Text Files"
 msgstr "Tập tin Văn bản Thuần"
 
-#: apostrophe/main_window.py:419
+#: apostrophe/main_window.py:535
 msgid "Open a .md file"
 msgstr "Mở một tập tin .md"
 
-#: apostrophe/main_window.py:498
-#, python-format
-msgid "Save changes to document “%s” before closing?"
-msgstr "Lưu các thay đổi trong tài liệu “%s” trước khi đóng lại chứ?"
+#: apostrophe/main_window.py:538
+msgid "Open"
+msgstr "Mở"
 
-#: apostrophe/main_window.py:503
-msgid "If you don’t save, all your changes will be permanently lost."
+#: apostrophe/main_window.py:616
+#, python-brace-format
+msgid ""
+"Failed to detect encoding for file:\n"
+"{file}\n"
+"\n"
+"The error was:\n"
+"{err_msg}"
+msgstr ""
+
+#: apostrophe/main_window.py:656
+#, fuzzy
+msgid "Save Changes?"
+msgstr "Lưu thành"
+
+#: apostrophe/main_window.py:657
+#, fuzzy, python-format
+msgid ""
+"“%s” contains unsaved changes. If you don’t save, all your changes will be "
+"permanently lost."
 msgstr "Nếu bạn không lưu tài liệu, các thay đổi của bạn sẽ hoàn toàn bị mất."
 
-#: apostrophe/main_window.py:506
-msgid "Close without saving"
-msgstr "Đóng không lưu"
+#: apostrophe/main_window.py:663
+msgid "Discard"
+msgstr ""
 
-#: apostrophe/main_window.py:509
-msgid "Save now"
-msgstr "Lưu ngay"
+#: apostrophe/preferences_dialog.py:97
+msgid "Always Ask"
+msgstr ""
 
-#: apostrophe/main_window.py:686
-msgid "New File"
-msgstr "Tập tin mới"
+#: apostrophe/preferences_dialog.py:101
+msgid "Always Use Restricted Preview"
+msgstr ""
 
-#: apostrophe/preview_layout_switcher.py:38
+#: apostrophe/preferences_dialog.py:105
+msgid "Always Use Unrestricted Preview"
+msgstr ""
+
+#: apostrophe/preview_layout_switcher.py:41
 msgid "Full-Width"
 msgstr "Toàn-chiều-rộng"
 
-#: apostrophe/preview_layout_switcher.py:40
+#: apostrophe/preview_layout_switcher.py:43
 msgid "Half-Width"
 msgstr "Nửa-chiều-rộng"
 
-#: apostrophe/preview_layout_switcher.py:42
+#: apostrophe/preview_layout_switcher.py:45
 msgid "Half-Height"
 msgstr "Nửa-chiều-cao"
 
-#: apostrophe/preview_layout_switcher.py:44
+#: apostrophe/preview_layout_switcher.py:47
 msgid "Windowed"
 msgstr "Cửa sổ"
 
-#: apostrophe/stats_handler.py:75
+#: apostrophe/stats_handler.py:122
+#, fuzzy, python-brace-format
+msgid "{:n} of {:n} Characters"
+msgstr "{:n} Ký tự"
+
+#: apostrophe/stats_handler.py:124
+#, python-brace-format
 msgid "{:n} Character"
 msgid_plural "{:n} Characters"
 msgstr[0] "{:n} Ký tự"
 
-#: apostrophe/stats_handler.py:77
+#: apostrophe/stats_handler.py:127
+#, fuzzy, python-brace-format
+msgid "{:n} of {:n} Words"
+msgstr "{:n} Từ"
+
+#: apostrophe/stats_handler.py:129
+#, python-brace-format
 msgid "{:n} Word"
 msgid_plural "{:n} Words"
 msgstr[0] "{:n} Từ"
 
-#: apostrophe/stats_handler.py:79
+#: apostrophe/stats_handler.py:132
+#, fuzzy, python-brace-format
+msgid "{:n} of {:n} Sentences"
+msgstr "{:n} Câu"
+
+#: apostrophe/stats_handler.py:134
+#, python-brace-format
 msgid "{:n} Sentence"
 msgid_plural "{:n} Sentences"
 msgstr[0] "{:n} Câu"
 
-#: apostrophe/stats_handler.py:81
+#: apostrophe/stats_handler.py:137
+#, fuzzy, python-brace-format
+msgid "{:n} of {:n} Paragraphs"
+msgstr "{:n} Đoạn"
+
+#: apostrophe/stats_handler.py:139
+#, python-brace-format
 msgid "{:n} Paragraph"
 msgid_plural "{:n} Paragraphs"
 msgstr[0] "{:n} Đoạn"
 
-#: apostrophe/stats_handler.py:83
+#: apostrophe/stats_handler.py:142
+#, fuzzy, python-brace-format
+msgid "{:d}:{:02d}:{:02d} of {:d}:{:02d}:{:02d} Read Time"
+msgstr "{:d}:{:02d}:{:02d} Thời gian đọc"
+
+#: apostrophe/stats_handler.py:144
+#, python-brace-format
 msgid "{:d}:{:02d}:{:02d} Read Time"
 msgstr "{:d}:{:02d}:{:02d} Thời gian đọc"
 
-#: apostrophe/text_view_drag_drop_handler.py:75
-#: apostrophe/text_view_drag_drop_handler.py:77
-msgid "web page"
-msgstr "trang thông tin điện tử"
-
-#: apostrophe/text_view_format_inserter.py:14
+#: apostrophe/text_view_format_inserter.py:24
 msgid "italic text"
 msgstr "chữ ghiêng"
 
-#: apostrophe/text_view_format_inserter.py:19
+#: apostrophe/text_view_format_inserter.py:29
 msgid "bold text"
 msgstr "chữ đậm"
 
-#: apostrophe/text_view_format_inserter.py:24
+#: apostrophe/text_view_format_inserter.py:34
 msgid "strikethrough text"
 msgstr "chữ bị gạch xóa"
 
-#: apostrophe/text_view_format_inserter.py:50
+#: apostrophe/text_view_format_inserter.py:49
+#: apostrophe/text_view_format_inserter.py:117
+#: apostrophe/text_view_format_inserter.py:187
 msgid "Item"
 msgstr "Mục"
 
-#: apostrophe/text_view_format_inserter.py:98
+#: apostrophe/text_view_format_inserter.py:258
 msgid "Header"
 msgstr "Đầu trang"
+
+#: apostrophe/text_view_format_inserter.py:329
+msgid "Quote"
+msgstr ""
+
+#: apostrophe/text_view_format_inserter.py:371
+msgid "code"
+msgstr ""
+
+#: apostrophe/text_view_format_inserter.py:394
+msgid "https://www.example.com"
+msgstr ""
+
+#: apostrophe/text_view_format_inserter.py:395
+#, fuzzy
+msgid "link text"
+msgstr "chữ ghiêng"
+
+#: apostrophe/text_view_format_inserter.py:429
+#: apostrophe/text_view_format_inserter.py:464
+msgid "image caption"
+msgstr ""
+
+#: apostrophe/text_view_format_inserter.py:441
+#, fuzzy
+msgid "Select an image"
+msgstr "Chọn tập tin CSS"
+
+#: apostrophe/text_view_format_inserter.py:553
+msgid ""
+"\n"
+"code\n"
+msgstr ""
+
+#: apostrophe/text_view.py:212 apostrophe/text_view.py:214
+msgid "web page"
+msgstr "trang thông tin điện tử"
+
+#~ msgid "Open file base path"
+#~ msgstr "Mở đường dẫn cơ sở tập tin"
+
+#~ msgid "Open file paths of the current session"
+#~ msgstr "Mở các đường dẫn tập tin của phiên làm việc hiện tại"
+
+#~ msgid "Manuel G., Wolf V."
+#~ msgstr "Manuel G., Wolf V."
+
+#~ msgid "Apostrophe website"
+#~ msgstr "Trang thông tin điện tử Apostrophe"
+
+#~ msgid "Paypal"
+#~ msgstr "Paypal"
+
+#~ msgid "Help to translate:"
+#~ msgstr "Hỗ trợ dịch:"
+
+#~ msgid "Damned Lies"
+#~ msgstr "Damned Lies"
+
+#~ msgid "CSS File"
+#~ msgstr "Tệp CSS"
+
+#~ msgid "New"
+#~ msgstr "Mới"
+
+#~ msgid "Save as…"
+#~ msgstr "Lưu thành…"
+
+#~ msgid "Find"
+#~ msgstr "Tìm kiếm"
+
+#~ msgid "Autohide headerbar"
+#~ msgstr "Tự động ẩn thanh tiêu đề"
+
+#~ msgid "Use bigger text"
+#~ msgstr "Dùng chữ lớn hơn"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Focus mode"
+#~ msgstr "Chế độ tập trung"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Hemingway mode"
+#~ msgstr "Chế độ Hemingway"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Find and replace"
+#~ msgstr "Tìm và thay thế"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Cut selected text to clipboard"
+#~ msgstr "Cắt chữ đã chọn vào clipboard"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Paste selected text from clipboard"
+#~ msgstr "Dán chữ đã chọn từ clipboard"
+
+#, python-format
+#~ msgid "Save changes to document “%s” before closing?"
+#~ msgstr "Lưu các thay đổi trong tài liệu “%s” trước khi đóng lại chứ?"
+
+#~ msgid "Close without saving"
+#~ msgstr "Đóng không lưu"
+
+#~ msgid "Save now"
+#~ msgstr "Lưu ngay"
 
 #~ msgid "Open Recent"
 #~ msgstr "Mới mở gần đây"

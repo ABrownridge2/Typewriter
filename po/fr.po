@@ -9,8 +9,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Apostrophe master\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/apostrophe/issues\n"
-"POT-Creation-Date: 2025-09-25 15:19+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-08 14:28+0200\n"
 "PO-Revision-Date: 2026-03-07 08:55+0100\n"
 "Last-Translator: Guillaume Bernard <associations@guillaume-bernard.fr>\n"
 "Language-Team: French <gnomefr@traduc.org>\n"
@@ -50,6 +50,7 @@ msgstr "Éditer du Markdown avec style"
 
 #. developer_name tag deprecated with Appstream 1.0
 #: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:9
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:11
 msgid "Manuel Genovés"
 msgstr "Manuel Genovés"
 
@@ -381,79 +382,87 @@ msgstr "Liste à puce incrémentielle"
 msgid "Show one bullet point after another in a slideshow"
 msgstr "Afficher une puce après l’autre dans un diaporama"
 
-#: data/ui/HeaderbarNarrow.ui:26 data/ui/Headerbar.ui:45
+#: data/ui/HeaderbarNarrow.ui:32 data/ui/Headerbar.ui:52
 msgid "Main Menu"
 msgstr "Menu principal"
 
-#: data/ui/HeaderbarNarrow.ui:51 data/ui/Headerbar.ui:10
-#: apostrophe/main_window.py:891 apostrophe/main_window.py:906
+#: data/ui/HeaderbarNarrow.ui:57 data/ui/Headerbar.ui:17
+#: apostrophe/main_window.py:898 apostrophe/main_window.py:913
 msgid "New File"
 msgstr "Nouveau fichier"
 
-#: data/ui/HeaderbarNarrow.ui:55 data/ui/Headerbar.ui:17
+#: data/ui/HeaderbarNarrow.ui:61 data/ui/Headerbar.ui:24
 msgid "_Open"
 msgstr "_Ouvrir"
 
-#: data/ui/HeaderbarNarrow.ui:59 data/ui/HeaderbarNarrow.ui:63
-#: data/ui/Headerbar.ui:26
+#: data/ui/HeaderbarNarrow.ui:65 data/ui/HeaderbarNarrow.ui:69
+#: data/ui/Headerbar.ui:33
 msgid "_Save"
 msgstr "_Enregistrer"
 
-#: data/ui/HeaderbarNarrow.ui:67 data/ui/Headerbar.ui:121
+#: data/ui/HeaderbarNarrow.ui:73 data/ui/Headerbar.ui:128
 msgid "_Save As..."
 msgstr "Enregistrer _sous..."
 
-#: data/ui/HeaderbarNarrow.ui:90 data/ui/Headerbar.ui:144
+#: data/ui/HeaderbarNarrow.ui:96 data/ui/Headerbar.ui:151
 msgid "Advanced _Export…"
 msgstr "_Exportation avancée…"
 
-#: data/ui/HeaderbarNarrow.ui:96 data/ui/Headerbar.ui:150
+#: data/ui/HeaderbarNarrow.ui:102 data/ui/Headerbar.ui:157
 msgid "_Copy HTML"
 msgstr "_Copier le code HTML"
 
-#: data/ui/HeaderbarNarrow.ui:104 data/ui/Headerbar.ui:79
+#: data/ui/HeaderbarNarrow.ui:110 data/ui/Headerbar.ui:86
 msgid "_Hemingway Mode"
 msgstr "Mode _Hemingway"
 
-#: data/ui/HeaderbarNarrow.ui:108 data/ui/Headerbar.ui:83
+#: data/ui/HeaderbarNarrow.ui:114 data/ui/Headerbar.ui:90
 msgid "_Focus Mode"
 msgstr "Mode c_oncentration"
 
-#: data/ui/HeaderbarNarrow.ui:114 data/ui/Headerbar.ui:56
+#: data/ui/HeaderbarNarrow.ui:120 data/ui/Headerbar.ui:63
 msgid "Search in the File"
 msgstr "Rechercher dans le fichier"
 
-#: data/ui/HeaderbarNarrow.ui:118 data/ui/Headerbar.ui:89
+#: data/ui/HeaderbarNarrow.ui:124 data/ui/Headerbar.ui:96
 msgid "Find and _Replace"
 msgstr "Rechercher et _remplacer"
 
-#: data/ui/HeaderbarNarrow.ui:124 data/ui/Headerbar.ui:95
+#: data/ui/HeaderbarNarrow.ui:130 data/ui/Headerbar.ui:102
 msgid "_Preferences"
 msgstr "_Préférences"
 
-#: data/ui/HeaderbarNarrow.ui:130 data/ui/Headerbar.ui:101
+#: data/ui/HeaderbarNarrow.ui:136 data/ui/Headerbar.ui:108
 msgid "Open _Tutorial"
 msgstr "Ouvrir le _tutoriel"
 
-#: data/ui/HeaderbarNarrow.ui:135 data/ui/Headerbar.ui:106
+#: data/ui/HeaderbarNarrow.ui:141 data/ui/Headerbar.ui:113
 msgid "_Keyboard Shortcuts"
 msgstr "Raccourcis c_lavier"
 
-#: data/ui/HeaderbarNarrow.ui:139 data/ui/Headerbar.ui:110
+#: data/ui/HeaderbarNarrow.ui:145 data/ui/Headerbar.ui:117
 msgid "_About Apostrophe"
 msgstr "À _propos d’Apostrophe"
 
-#: data/ui/Headerbar.ui:20
+#: data/ui/Headerbar.ui:10
+msgid "Show Outline"
+msgstr "Afficher le sommaire"
+
+#: data/ui/Headerbar.ui:27
 msgid "Open Markdown File"
 msgstr "Ouvrir un fichier Markdown"
 
-#: data/ui/Headerbar.ui:29
+#: data/ui/Headerbar.ui:36
 msgid "Save Markdown File"
 msgstr "Enregistrer le fichier Markdown"
 
 #: data/ui/InlinePreviewPopover.ui:42
 msgid "Not Found"
 msgstr "Non trouvé"
+
+#: data/ui/OutlineView.ui:19
+msgid "Outline"
+msgstr "Sommaire"
 
 #: data/ui/Preferences.ui:12 data/ui/Preferences.ui:13
 msgid "Check Spelling"
@@ -835,11 +844,11 @@ msgstr "Liste ordonnée"
 msgid "Check List"
 msgstr "Liste à cocher"
 
-#: data/ui/Window.ui:64
+#: data/ui/Window.ui:70
 msgid "This file may be insecure"
 msgstr "Ce fichier n’est peut-être pas sûr"
 
-#: data/ui/Window.ui:65
+#: data/ui/Window.ui:71
 msgid ""
 "Previewing files from untrusted sources can be dangerous.\n"
 "If you're unsure about the contents of this file, open it in the Restricted "
@@ -849,30 +858,30 @@ msgstr ""
 "Si vous n’êtes pas certain du contenu de ce fichier, ouvrez-le dans l’aperçu "
 "restreint où Javascript et HTML sont désactivés."
 
-#: data/ui/Window.ui:75
+#: data/ui/Window.ui:81
 msgid "Load Preview"
 msgstr "Charger l’aperçu"
 
-#: data/ui/Window.ui:84
+#: data/ui/Window.ui:90
 msgid "Load Restricted Preview"
 msgstr "Charger l’aperçu restreint"
 
-#: data/ui/Window.ui:180
+#: data/ui/Window.ui:186
 msgid ""
 "Apostrophe closed unexpectedly. This file has been recovered from an autosave"
 msgstr ""
 "Apostrophe s’est fermé de façon inattendue. Ce fichier a été récupéré de la "
 "sauvegarde automatique"
 
-#: data/ui/Window.ui:196
+#: data/ui/Window.ui:202
 msgid "File Has Changed on Disk"
 msgstr "Le fichier a été modifié sur le disque"
 
-#: data/ui/Window.ui:206
+#: data/ui/Window.ui:212
 msgid "The file has been changed by another program"
 msgstr "Le fichier a été modifié par un autre programme"
 
-#: data/ui/Window.ui:218
+#: data/ui/Window.ui:224
 msgid "_Discard Changes and Reload"
 msgstr "_Abandonner les modifications et réactualiser"
 
@@ -898,8 +907,8 @@ msgid "Export to %s"
 msgstr "Exporter vers %s"
 
 #: apostrophe/export_dialog.py:122 apostrophe/export_dialog.py:324
-#: apostrophe/export_dialog.py:329 apostrophe/main_window.py:446
-#: apostrophe/main_window.py:532 apostrophe/main_window.py:655
+#: apostrophe/export_dialog.py:329 apostrophe/main_window.py:453
+#: apostrophe/main_window.py:539 apostrophe/main_window.py:662
 msgid "Cancel"
 msgstr "Annuler"
 
@@ -908,6 +917,7 @@ msgid "Apostrophe experienced an error while trying to export:"
 msgstr "Apostrophe a rencontré une erreur lors de la tentative d’exportation :"
 
 #: apostrophe/export_dialog.py:230
+#, python-brace-format
 msgid "Export to {}"
 msgstr "Exporter vers {}"
 
@@ -967,39 +977,39 @@ msgid "adverb"
 msgstr "adverbe"
 
 #. Hemingway Toast
-#: apostrophe/main_window.py:161
+#: apostrophe/main_window.py:165
 msgid "Text can't be deleted while on Hemingway mode"
 msgstr "En mode Hemingway, le texte ne peut pas être supprimé"
 
-#: apostrophe/main_window.py:164
+#: apostrophe/main_window.py:168
 msgid "Tell me more"
 msgstr "En savoir plus"
 
-#: apostrophe/main_window.py:442
+#: apostrophe/main_window.py:449
 msgid "Save your File"
 msgstr "Enregistrer le document"
 
-#: apostrophe/main_window.py:445 apostrophe/main_window.py:657
+#: apostrophe/main_window.py:452 apostrophe/main_window.py:664
 msgid "Save"
 msgstr "Enregistrer"
 
-#: apostrophe/main_window.py:521
+#: apostrophe/main_window.py:528
 msgid "Markdown Files"
 msgstr "Fichiers Markdown"
 
-#: apostrophe/main_window.py:525
+#: apostrophe/main_window.py:532
 msgid "Plain Text Files"
 msgstr "Fichiers de texte brut"
 
-#: apostrophe/main_window.py:528
+#: apostrophe/main_window.py:535
 msgid "Open a .md file"
 msgstr "Ouvrir un fichier .md"
 
-#: apostrophe/main_window.py:531
+#: apostrophe/main_window.py:538
 msgid "Open"
 msgstr "Ouvrir"
 
-#: apostrophe/main_window.py:609
+#: apostrophe/main_window.py:616
 #, python-brace-format
 msgid ""
 "Failed to detect encoding for file:\n"
@@ -1014,11 +1024,11 @@ msgstr ""
 "L’erreur est :\n"
 "{err_msg}"
 
-#: apostrophe/main_window.py:649
+#: apostrophe/main_window.py:656
 msgid "Save Changes?"
 msgstr "Enregistrer les modifications ?"
 
-#: apostrophe/main_window.py:650
+#: apostrophe/main_window.py:657
 #, python-format
 msgid ""
 "“%s” contains unsaved changes. If you don’t save, all your changes will be "
@@ -1027,7 +1037,7 @@ msgstr ""
 "« %s » contient des modifications non enregistrées. Si vous n’enregistrez "
 "pas, celles-ci seront définitivement perdues."
 
-#: apostrophe/main_window.py:656
+#: apostrophe/main_window.py:663
 msgid "Discard"
 msgstr "Abandonner"
 
@@ -1060,50 +1070,60 @@ msgid "Windowed"
 msgstr "Fenêtré"
 
 #: apostrophe/stats_handler.py:122
+#, python-brace-format
 msgid "{:n} of {:n} Characters"
 msgstr "{:n} de {:n} caractères"
 
 #: apostrophe/stats_handler.py:124
+#, python-brace-format
 msgid "{:n} Character"
 msgid_plural "{:n} Characters"
 msgstr[0] "{:n} caractère"
 msgstr[1] "{:n} caractères"
 
 #: apostrophe/stats_handler.py:127
+#, python-brace-format
 msgid "{:n} of {:n} Words"
 msgstr "{:n} de {:n} mots"
 
 #: apostrophe/stats_handler.py:129
+#, python-brace-format
 msgid "{:n} Word"
 msgid_plural "{:n} Words"
 msgstr[0] "{:n} mot"
 msgstr[1] "{:n} mots"
 
 #: apostrophe/stats_handler.py:132
+#, python-brace-format
 msgid "{:n} of {:n} Sentences"
 msgstr "{:n} de {:n} phrases"
 
 #: apostrophe/stats_handler.py:134
+#, python-brace-format
 msgid "{:n} Sentence"
 msgid_plural "{:n} Sentences"
 msgstr[0] "{:n} phrase"
 msgstr[1] "{:n} phrases"
 
 #: apostrophe/stats_handler.py:137
+#, python-brace-format
 msgid "{:n} of {:n} Paragraphs"
 msgstr "{:n} de {:n} paragraphes"
 
 #: apostrophe/stats_handler.py:139
+#, python-brace-format
 msgid "{:n} Paragraph"
 msgid_plural "{:n} Paragraphs"
 msgstr[0] "{:n} paragraphe"
 msgstr[1] "{:n} paragraphes"
 
 #: apostrophe/stats_handler.py:142
+#, python-brace-format
 msgid "{:d}:{:02d}:{:02d} of {:d}:{:02d}:{:02d} Read Time"
 msgstr "{:d}:{:02d}:{:02d} de temps de lecture sur {:d}:{:02d}:{:02d}"
 
 #: apostrophe/stats_handler.py:144
+#, python-brace-format
 msgid "{:d}:{:02d}:{:02d} Read Time"
 msgstr "Temps de lecture {:d}:{:02d}:{:02d}"
 
