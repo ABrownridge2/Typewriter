@@ -4,9 +4,10 @@
 # Asier Saratsua Garmendia <asiersarasua@ni.eus>, 2021, 2022, 2023, 2024, 2025.
 #
 msgid ""
-msgstr "Project-Id-Version: Apostrophe\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/apostrophe/issues\n"
-"POT-Creation-Date: 2025-09-12 19:43+0000\n"
+msgstr ""
+"Project-Id-Version: Apostrophe\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-08 14:28+0200\n"
 "PO-Revision-Date: 2025-09-14 17:00+0100\n"
 "Last-Translator: Asier Saratsua Garmendia <asiersarasua@ni.eus>\n"
 "Language-Team: Basque <librezale@librezale.eus>\n"
@@ -40,12 +41,15 @@ msgstr "Editatu markdown formatuko testua estiloarekin"
 
 #. developer_name tag deprecated with Appstream 1.0
 #: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:9
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:11
 msgid "Manuel Genovés"
 msgstr "Manuel Genovés"
 
 #: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:14
 msgid "Focus on your writing with a clean, distraction-free markdown editor."
-msgstr "Eutsi arretari idazten ari zarenean, distrakziorik gabeko markdown editore garbi batekin."
+msgstr ""
+"Eutsi arretari idazten ari zarenean, distrakziorik gabeko markdown editore "
+"garbi batekin."
 
 #: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:15
 msgid "Features:"
@@ -67,7 +71,9 @@ msgstr "Gai iluna, argia eta sepia"
 msgid ""
 "Everything you expect from a text editor, such as spellchecking or document "
 "statistics"
-msgstr "Testu-editore batean espero den guztia, ortografiaren egiaztatzea eta dokumentu-estatistikak barne."
+msgstr ""
+"Testu-editore batean espero den guztia, ortografiaren egiaztatzea eta "
+"dokumentu-estatistikak barne."
 
 #: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:21
 msgid "Live preview of what you write"
@@ -77,7 +83,9 @@ msgstr "Idazten ari zarenaren aurrebista dinamikoa"
 msgid ""
 "Export to all kind of formats: PDF, Word/Libreoffice, LaTeX, or even HTML "
 "slideshows"
-msgstr "Esportatu edozein formatu motatara: PDF, Word/Libreoffice, LaTeX, edo baita HTML diapositiba-aurkezpenak ere"
+msgstr ""
+"Esportatu edozein formatu motatara: PDF, Word/Libreoffice, LaTeX, edo baita "
+"HTML diapositiba-aurkezpenak ere"
 
 #: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:55
 msgid "Main window"
@@ -93,11 +101,15 @@ msgstr "Taula bat txertatzea tresna-barraren laguntzarekin"
 
 #: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:67
 msgid "The preview lets you see a live rendered version of your document"
-msgstr "Aurrebistaren bidez, zure dokumentuaren bertsio errendatu bizi bat ikusi dezakezu"
+msgstr ""
+"Aurrebistaren bidez, zure dokumentuaren bertsio errendatu bizi bat ikusi "
+"dezakezu"
 
 #: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:71
 msgid "The focus mode allow for a more distraction-free experience"
-msgstr "Arretari eusteko moduaren bidez distrakzio gutxiagoko esperientzia eduki daiteke"
+msgstr ""
+"Arretari eusteko moduaren bidez distrakzio gutxiagoko esperientzia eduki "
+"daiteke"
 
 #: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:47
 msgid "Color scheme"
@@ -121,7 +133,8 @@ msgstr "Sinkronizatu editorearen/aurrebistaren korritzea"
 
 #: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:62
 msgid "Keep the editor and preview scroll positions in sync."
-msgstr "Mantendu editorearen eta aurrebistaren korritze-posizioa sinkronizatuta."
+msgstr ""
+"Mantendu editorearen eta aurrebistaren korritze-posizioa sinkronizatuta."
 
 #: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:68
 msgid "Input format"
@@ -129,7 +142,9 @@ msgstr "Sarrerako formatua"
 
 #: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:69
 msgid "Input format to use when previewing and exporting using Pandoc."
-msgstr "Pandoc erabiliz aurrebista sortzean eta esportatzean erabiliko den sarrerako formatua."
+msgstr ""
+"Pandoc erabiliz aurrebista sortzean eta esportatzean erabiliko den sarrerako "
+"formatua."
 
 #: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:75
 msgid "Autohide Headerbar"
@@ -195,7 +210,8 @@ msgstr "Aurrebista aktiboa"
 
 #: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:125
 msgid "Whether showing of preview is active when launching a new window."
-msgstr "Leiho berria abiarazten denean aurrebista erakustea aktibo dagoen ala ez."
+msgstr ""
+"Leiho berria abiarazten denean aurrebista erakustea aktibo dagoen ala ez."
 
 #: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:131
 msgid "Text size"
@@ -237,9 +253,13 @@ msgid ""
 "interesting exercise for improving your writing skills, gaining focus or "
 "facing the task on hand with a different mindset.\n"
 "  "
-msgstr "Hemingway moduak idazmakina batean idazteko esperientzia imitatzen du: ez du uzten testurik ezabatzen edo inolako ediziorik egiten. \n"
+msgstr ""
+"Hemingway moduak idazmakina batean idazteko esperientzia imitatzen du: ez du "
+"uzten testurik ezabatzen edo inolako ediziorik egiten. \n"
 "\n"
-"Aurrera egitea beste aukerarik ez edukitzea frustagarria izan daiteke, baina ariketa interesgarria izan daiteke idazteko gaitasunak hobetzeko, fokuratzen ikasteko edo lanari beste ikuspegi batetik ekiteko.\n"
+"Aurrera egitea beste aukerarik ez edukitzea frustagarria izan daiteke, baina "
+"ariketa interesgarria izan daiteke idazteko gaitasunak hobetzeko, fokuratzen "
+"ikasteko edo lanari beste ikuspegi batetik ekiteko.\n"
 "  "
 
 #: data/ui/AboutHemingway.ui:13
@@ -287,7 +307,9 @@ msgstr "Autonomoa"
 msgid ""
 "Use a header and footer to include things like stylesheets and meta "
 "information"
-msgstr "Erabili goiburua eta  orri-oina estilo-orriak eta meta-informazioa bezalako gauzak gehitzeko"
+msgstr ""
+"Erabili goiburua eta  orri-oina estilo-orriak eta meta-informazioa bezalako "
+"gauzak gehitzeko"
 
 #: data/ui/Export.ui:96
 msgid "Relative to Absolute"
@@ -346,79 +368,87 @@ msgstr "Bulet inkrementalak"
 msgid "Show one bullet point after another in a slideshow"
 msgstr "Erakutsi buleta bat bestearen atzetik diapositiba-aurkezpenetan"
 
-#: data/ui/HeaderbarNarrow.ui:26 data/ui/Headerbar.ui:43
+#: data/ui/HeaderbarNarrow.ui:32 data/ui/Headerbar.ui:52
 msgid "Main Menu"
 msgstr "Menu nagusia"
 
-#: data/ui/HeaderbarNarrow.ui:51 data/ui/Headerbar.ui:10
-#: apostrophe/main_window.py:891 apostrophe/main_window.py:906
+#: data/ui/HeaderbarNarrow.ui:57 data/ui/Headerbar.ui:17
+#: apostrophe/main_window.py:898 apostrophe/main_window.py:913
 msgid "New File"
 msgstr "Fitxategi berria"
 
-#: data/ui/HeaderbarNarrow.ui:55 data/ui/Headerbar.ui:17
+#: data/ui/HeaderbarNarrow.ui:61 data/ui/Headerbar.ui:24
 msgid "_Open"
 msgstr "_Ireki"
 
-#: data/ui/HeaderbarNarrow.ui:59 data/ui/HeaderbarNarrow.ui:63
-#: data/ui/Headerbar.ui:25
+#: data/ui/HeaderbarNarrow.ui:65 data/ui/HeaderbarNarrow.ui:69
+#: data/ui/Headerbar.ui:33
 msgid "_Save"
 msgstr "_Gorde"
 
-#: data/ui/HeaderbarNarrow.ui:67 data/ui/Headerbar.ui:119
+#: data/ui/HeaderbarNarrow.ui:73 data/ui/Headerbar.ui:128
 msgid "_Save As..."
 msgstr "_Gorde honela..."
 
-#: data/ui/HeaderbarNarrow.ui:90 data/ui/Headerbar.ui:142
+#: data/ui/HeaderbarNarrow.ui:96 data/ui/Headerbar.ui:151
 msgid "Advanced _Export…"
 msgstr "_Esportazio aurreratua…"
 
-#: data/ui/HeaderbarNarrow.ui:96 data/ui/Headerbar.ui:148
+#: data/ui/HeaderbarNarrow.ui:102 data/ui/Headerbar.ui:157
 msgid "_Copy HTML"
 msgstr "_Kopiatu HTMLa"
 
-#: data/ui/HeaderbarNarrow.ui:104 data/ui/Headerbar.ui:77
+#: data/ui/HeaderbarNarrow.ui:110 data/ui/Headerbar.ui:86
 msgid "_Hemingway Mode"
 msgstr "He_mingway modua"
 
-#: data/ui/HeaderbarNarrow.ui:108 data/ui/Headerbar.ui:81
+#: data/ui/HeaderbarNarrow.ui:114 data/ui/Headerbar.ui:90
 msgid "_Focus Mode"
 msgstr "_Fokuratze modua"
 
-#: data/ui/HeaderbarNarrow.ui:114 data/ui/Headerbar.ui:54
+#: data/ui/HeaderbarNarrow.ui:120 data/ui/Headerbar.ui:63
 msgid "Search in the File"
 msgstr "Bilatu fitxategian"
 
-#: data/ui/HeaderbarNarrow.ui:118 data/ui/Headerbar.ui:87
+#: data/ui/HeaderbarNarrow.ui:124 data/ui/Headerbar.ui:96
 msgid "Find and _Replace"
 msgstr "Bilatu eta _ordeztu"
 
-#: data/ui/HeaderbarNarrow.ui:124 data/ui/Headerbar.ui:93
+#: data/ui/HeaderbarNarrow.ui:130 data/ui/Headerbar.ui:102
 msgid "_Preferences"
 msgstr "_Hobespenak"
 
-#: data/ui/HeaderbarNarrow.ui:130 data/ui/Headerbar.ui:99
+#: data/ui/HeaderbarNarrow.ui:136 data/ui/Headerbar.ui:108
 msgid "Open _Tutorial"
 msgstr "Ireki t_utoriala"
 
-#: data/ui/HeaderbarNarrow.ui:135 data/ui/Headerbar.ui:104
+#: data/ui/HeaderbarNarrow.ui:141 data/ui/Headerbar.ui:113
 msgid "_Keyboard Shortcuts"
 msgstr "Las_ter-teklak"
 
-#: data/ui/HeaderbarNarrow.ui:139 data/ui/Headerbar.ui:108
+#: data/ui/HeaderbarNarrow.ui:145 data/ui/Headerbar.ui:117
 msgid "_About Apostrophe"
 msgstr "Apostrophe aplikazioari _buruz"
 
-#: data/ui/Headerbar.ui:19
+#: data/ui/Headerbar.ui:10
+msgid "Show Outline"
+msgstr ""
+
+#: data/ui/Headerbar.ui:27
 msgid "Open Markdown File"
 msgstr "Ireki markdown fitxategia"
 
-#: data/ui/Headerbar.ui:27
+#: data/ui/Headerbar.ui:36
 msgid "Save Markdown File"
 msgstr "Gorde markdown fitxategia"
 
 #: data/ui/InlinePreviewPopover.ui:42
 msgid "Not Found"
 msgstr "Ez aurkitua"
+
+#: data/ui/OutlineView.ui:19
+msgid "Outline"
+msgstr ""
 
 #: data/ui/Preferences.ui:12 data/ui/Preferences.ui:13
 msgid "Check Spelling"
@@ -689,7 +719,8 @@ msgid ""
 "\n"
 "Install it from Apostrophe's page in Software\n"
 "or by running the following command in a terminal:"
-msgstr "Apostrophe aplikazioak TeXLive hedapena behar\n"
+msgstr ""
+"Apostrophe aplikazioak TeXLive hedapena behar\n"
 "du PDF edo LaTeX fitxategiak esportatzeko.\n"
 "\n"
 "Instalatu ezasu Software aplikazioa erabiliz edo\n"
@@ -705,7 +736,8 @@ msgid ""
 "in order to export PDF or LaTeX files.\n"
 "\n"
 "Install it from your distribution repositories."
-msgstr "Apostrophe aplikazioak TeXLive behar du\n"
+msgstr ""
+"Apostrophe aplikazioak TeXLive behar du\n"
 "PDF edo LaTeX fitxategiak esportatzeko.\n"
 "\n"
 "Instalatu ezazu banaketaren biltegietatik."
@@ -795,48 +827,53 @@ msgstr "Zerrenda ordenatua"
 msgid "Check List"
 msgstr "Egiaztatze-zerrenda"
 
-#: data/ui/Window.ui:64
+#: data/ui/Window.ui:70
 msgid "This file may be insecure"
 msgstr "Fitxategia ez segurua izan daiteke"
 
-#: data/ui/Window.ui:65
+#: data/ui/Window.ui:71
 msgid ""
 "Previewing files from untrusted sources can be dangerous.\n"
 "If you're unsure about the contents of this file, open it in the Restricted "
 "Preview where javascript and HTML are disabled."
-msgstr "Fitxategiak fidagarriak ez diren iturburuetatik ikustea arriskutsua izan daiteke.\n"
-"Fitxategi honen edukiez fidatzen ez bazara, ireki ezazu aurrebista mugatuan, JavaScript eta HTML desgaitu daitezen."
+msgstr ""
+"Fitxategiak fidagarriak ez diren iturburuetatik ikustea arriskutsua izan "
+"daiteke.\n"
+"Fitxategi honen edukiez fidatzen ez bazara, ireki ezazu aurrebista mugatuan, "
+"JavaScript eta HTML desgaitu daitezen."
 
-#: data/ui/Window.ui:75
+#: data/ui/Window.ui:81
 msgid "Load Preview"
 msgstr "Kargatu aurrebista"
 
-#: data/ui/Window.ui:84
+#: data/ui/Window.ui:90
 msgid "Load Restricted Preview"
 msgstr "Kargatu aurrebista mugatua"
 
-#: data/ui/Window.ui:180
+#: data/ui/Window.ui:186
 msgid ""
 "Apostrophe closed unexpectedly. This file has been recovered from an autosave"
-msgstr "Apostrophe ustekabean itxi da. Fitxategi hau gordetze automatiko batetik berreskuratu da"
+msgstr ""
+"Apostrophe ustekabean itxi da. Fitxategi hau gordetze automatiko batetik "
+"berreskuratu da"
 
-#: data/ui/Window.ui:196
+#: data/ui/Window.ui:202
 msgid "File Has Changed on Disk"
 msgstr "Fitxategia diskoan aldatu da"
 
-#: data/ui/Window.ui:206
+#: data/ui/Window.ui:212
 msgid "The file has been changed by another program"
 msgstr "Fitxategia beste programa batek aldatu du"
 
-#: data/ui/Window.ui:218
+#: data/ui/Window.ui:224
 msgid "_Discard Changes and Reload"
 msgstr "_Baztertu aldaketak eta birkargatu"
 
-#: apostrophe/application.py:303
+#: apostrophe/application.py:305
 msgid "Donate"
 msgstr "Lagundu diruz"
 
-#: apostrophe/application.py:304
+#: apostrophe/application.py:306
 msgid "Translations"
 msgstr "Itzulpenak"
 
@@ -854,8 +891,8 @@ msgid "Export to %s"
 msgstr "Esportatu hona: %s"
 
 #: apostrophe/export_dialog.py:122 apostrophe/export_dialog.py:324
-#: apostrophe/export_dialog.py:329 apostrophe/main_window.py:446
-#: apostrophe/main_window.py:532 apostrophe/main_window.py:655
+#: apostrophe/export_dialog.py:329 apostrophe/main_window.py:453
+#: apostrophe/main_window.py:539 apostrophe/main_window.py:662
 msgid "Cancel"
 msgstr "Utzi"
 
@@ -864,6 +901,7 @@ msgid "Apostrophe experienced an error while trying to export:"
 msgstr "Apostrophek errore bat izan du esportatzen saiatzean:"
 
 #: apostrophe/export_dialog.py:230
+#, python-brace-format
 msgid "Export to {}"
 msgstr "Esportatu hone: {}"
 
@@ -873,7 +911,8 @@ msgid ""
 "An error happened while trying to export:\n"
 "\n"
 "{err_msg}"
-msgstr "Errorea gertatu da esportazioan:\n"
+msgstr ""
+"Errorea gertatu da esportazioan:\n"
 "\n"
 "{err_msg}"
 
@@ -922,39 +961,39 @@ msgid "adverb"
 msgstr "adberbioa"
 
 #. Hemingway Toast
-#: apostrophe/main_window.py:161
+#: apostrophe/main_window.py:165
 msgid "Text can't be deleted while on Hemingway mode"
 msgstr "Testua ezin da aldatu Hemingway moduan"
 
-#: apostrophe/main_window.py:164
+#: apostrophe/main_window.py:168
 msgid "Tell me more"
 msgstr "Zergatik?"
 
-#: apostrophe/main_window.py:442
+#: apostrophe/main_window.py:449
 msgid "Save your File"
 msgstr "Gorde zure fitxategia"
 
-#: apostrophe/main_window.py:445 apostrophe/main_window.py:657
+#: apostrophe/main_window.py:452 apostrophe/main_window.py:664
 msgid "Save"
 msgstr "Gorde"
 
-#: apostrophe/main_window.py:521
+#: apostrophe/main_window.py:528
 msgid "Markdown Files"
 msgstr "Markdown fitxategiak"
 
-#: apostrophe/main_window.py:525
+#: apostrophe/main_window.py:532
 msgid "Plain Text Files"
 msgstr "Testu soileko fitxategiak"
 
-#: apostrophe/main_window.py:528
+#: apostrophe/main_window.py:535
 msgid "Open a .md file"
 msgstr "Ireki .md fitxategia"
 
-#: apostrophe/main_window.py:531
+#: apostrophe/main_window.py:538
 msgid "Open"
 msgstr "Ireki"
 
-#: apostrophe/main_window.py:609
+#: apostrophe/main_window.py:616
 #, python-brace-format
 msgid ""
 "Failed to detect encoding for file:\n"
@@ -962,24 +1001,27 @@ msgid ""
 "\n"
 "The error was:\n"
 "{err_msg}"
-msgstr "Huts egin du kodeketa detektatzeak honako fitxategian:\n"
+msgstr ""
+"Huts egin du kodeketa detektatzeak honako fitxategian:\n"
 "{file}\n"
 "\n"
 "Errorea honakoa izan da:\n"
 "{err_msg}"
 
-#: apostrophe/main_window.py:649
+#: apostrophe/main_window.py:656
 msgid "Save Changes?"
 msgstr "Gorde aldaketak?"
 
-#: apostrophe/main_window.py:650
+#: apostrophe/main_window.py:657
 #, python-format
 msgid ""
 "“%s” contains unsaved changes. If you don’t save, all your changes will be "
 "permanently lost."
-msgstr "“%s” dokumentuak gorde gabeko aldaketak ditu. Gordetzen ez baduzu, aldaketa guztiak betiko galduko dira."
+msgstr ""
+"“%s” dokumentuak gorde gabeko aldaketak ditu. Gordetzen ez baduzu, aldaketa "
+"guztiak betiko galduko dira."
 
-#: apostrophe/main_window.py:656
+#: apostrophe/main_window.py:663
 msgid "Discard"
 msgstr "Baztertu"
 
@@ -1012,50 +1054,60 @@ msgid "Windowed"
 msgstr "Leihoduna"
 
 #: apostrophe/stats_handler.py:122
+#, python-brace-format
 msgid "{:n} of {:n} Characters"
 msgstr "{:n} / {:n} karaktere"
 
 #: apostrophe/stats_handler.py:124
+#, python-brace-format
 msgid "{:n} Character"
 msgid_plural "{:n} Characters"
 msgstr[0] "Karaktere {:n}"
 msgstr[1] "{:n} karektere"
 
 #: apostrophe/stats_handler.py:127
+#, python-brace-format
 msgid "{:n} of {:n} Words"
 msgstr "{:n} / {:n} hitz"
 
 #: apostrophe/stats_handler.py:129
+#, python-brace-format
 msgid "{:n} Word"
 msgid_plural "{:n} Words"
 msgstr[0] "Hitz {:n}"
 msgstr[1] "{:n} hitz"
 
 #: apostrophe/stats_handler.py:132
+#, python-brace-format
 msgid "{:n} of {:n} Sentences"
 msgstr "{:n} / {:n} esaldi"
 
 #: apostrophe/stats_handler.py:134
+#, python-brace-format
 msgid "{:n} Sentence"
 msgid_plural "{:n} Sentences"
 msgstr[0] "Esaldi {:n}"
 msgstr[1] "{:n} esaldi"
 
 #: apostrophe/stats_handler.py:137
+#, python-brace-format
 msgid "{:n} of {:n} Paragraphs"
 msgstr "{:n} / {:n} paragrafo"
 
 #: apostrophe/stats_handler.py:139
+#, python-brace-format
 msgid "{:n} Paragraph"
 msgid_plural "{:n} Paragraphs"
 msgstr[0] "Paragrafo {:n}"
 msgstr[1] "{:n} paragrafo"
 
 #: apostrophe/stats_handler.py:142
+#, python-brace-format
 msgid "{:d}:{:02d}:{:02d} of {:d}:{:02d}:{:02d} Read Time"
 msgstr "{:d}:{:02d}:{:02d} of {:d}:{:02d}:{:02d} irakurtzeko denbora"
 
 #: apostrophe/stats_handler.py:144
+#, python-brace-format
 msgid "{:d}:{:02d}:{:02d} Read Time"
 msgstr "{:d}:{:02d}:{:02d} irakurtzeko denbora"
 
@@ -1110,7 +1162,8 @@ msgstr "Hautatu irudi bat"
 msgid ""
 "\n"
 "code\n"
-msgstr "\n"
+msgstr ""
+"\n"
 "kodea\n"
 
 #: apostrophe/text_view.py:212 apostrophe/text_view.py:214

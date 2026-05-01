@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Apostrophe\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/apostrophe/issues\n"
-"POT-Creation-Date: 2025-08-31 18:30+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-08 14:28+0200\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Ser82-png <asvmail.as@gmail.com>\n"
 "Language-Team: \n"
@@ -10,8 +10,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || "
-"n%100>14) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
 "X-Generator: Poedit 3.0.1\n"
 
 #: data/org.gnome.gitlab.somas.Apostrophe.desktop.in.in:2
@@ -38,13 +38,15 @@ msgstr "Редактировать в стиле Markdown"
 
 #. developer_name tag deprecated with Appstream 1.0
 #: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:9
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:11
 msgid "Manuel Genovés"
 msgstr "Manuel Genovés"
 
 #: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:14
 msgid "Focus on your writing with a clean, distraction-free markdown editor."
 msgstr ""
-"Сосредоточьтесь на написании текста с помощью простого, не отвлекающего внимание markdown редактора."
+"Сосредоточьтесь на написании текста с помощью простого, не отвлекающего "
+"внимание markdown редактора."
 
 #: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:15
 msgid "Features:"
@@ -63,18 +65,24 @@ msgid "Dark, light and sepia themes"
 msgstr "Тёмная, светлая и «сепия» темы"
 
 #: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:20
-msgid "Everything you expect from a text editor, such as spellchecking or document statistics"
+msgid ""
+"Everything you expect from a text editor, such as spellchecking or document "
+"statistics"
 msgstr ""
-"Всё, что вы ожидаете от текстового редактора, например, проверка орфографии или статистика "
-"документов"
+"Всё, что вы ожидаете от текстового редактора, например, проверка орфографии "
+"или статистика документов"
 
 #: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:21
 msgid "Live preview of what you write"
 msgstr "Предварительный просмотр написанного в режиме реального времени"
 
 #: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:22
-msgid "Export to all kind of formats: PDF, Word/Libreoffice, LaTeX, or even HTML slideshows"
-msgstr "Экспорт во всевозможные форматы: PDF, Word/Libreoffice, LaTeX или даже слайд-шоу HTML"
+msgid ""
+"Export to all kind of formats: PDF, Word/Libreoffice, LaTeX, or even HTML "
+"slideshows"
+msgstr ""
+"Экспорт во всевозможные форматы: PDF, Word/Libreoffice, LaTeX или даже слайд-"
+"шоу HTML"
 
 #: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:55
 msgid "Main window"
@@ -94,7 +102,8 @@ msgstr "Предварительный просмотр позволяет по�
 
 #: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:71
 msgid "The focus mode allow for a more distraction-free experience"
-msgstr "Режим сосредоточения позволяет избавиться от большинства отвлекающих факторов"
+msgstr ""
+"Режим сосредоточения позволяет избавиться от большинства отвлекающих факторов"
 
 #: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:47
 msgid "Color scheme"
@@ -102,7 +111,8 @@ msgstr "Цветовая схема"
 
 #: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:48
 msgid "Use the color scheme in the application's UI and in the text area."
-msgstr "Используйте цветовую схему в интерфейсе приложения и в текстовой области."
+msgstr ""
+"Используйте цветовую схему в интерфейсе приложения и в текстовой области."
 
 #: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:54
 msgid "Check spelling while typing"
@@ -118,7 +128,9 @@ msgstr "Синхронизировать прокрутку в редактор�
 
 #: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:62
 msgid "Keep the editor and preview scroll positions in sync."
-msgstr "Сохранить синхронизацию положения между редактором и предварительным просмотром."
+msgstr ""
+"Сохранить синхронизацию положения между редактором и предварительным "
+"просмотром."
 
 #: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:68
 msgid "Input format"
@@ -127,7 +139,8 @@ msgstr "Формат ввода"
 #: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:69
 msgid "Input format to use when previewing and exporting using Pandoc."
 msgstr ""
-"Входной формат для использования при предварительном просмотре и экспорте с использованием Pandoc."
+"Входной формат для использования при предварительном просмотре и экспорте с "
+"использованием Pandoc."
 
 #: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:75
 msgid "Autohide Headerbar"
@@ -153,7 +166,8 @@ msgstr "Символов в строке"
 msgid "Maximum number of characters per line within the editor."
 msgstr "Максимальное количество символов в сроке в окне редактора."
 
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:96 data/ui/AboutHemingway.ui:6
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:96
+#: data/ui/AboutHemingway.ui:6
 msgid "Hemingway Mode"
 msgstr "Режим Хемингуэя"
 
@@ -177,7 +191,8 @@ msgstr "Режим предпросмотра"
 msgid "How to display the preview."
 msgstr "Как показывать предпросмотр."
 
-#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:117 data/ui/Preferences.ui:64
+#: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:117
+#: data/ui/Preferences.ui:64
 msgid "Preview Security"
 msgstr "Безопасность просмотра"
 
@@ -191,7 +206,9 @@ msgstr "Активный предпросмотр"
 
 #: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:125
 msgid "Whether showing of preview is active when launching a new window."
-msgstr "Определяет, будет ли активен предварительный просмотр при запуске нового окна."
+msgstr ""
+"Определяет, будет ли активен предварительный просмотр при запуске нового "
+"окна."
 
 #: data/org.gnome.gitlab.somas.Apostrophe.gschema.xml:131
 msgid "Text size"
@@ -229,18 +246,20 @@ msgstr ""
 
 #: data/ui/AboutHemingway.ui:7
 msgid ""
-"The Hemingway Mode mimics the experience of writing on a typewriter, not allowing you to delete any "
-"text or doing any kind of editing. \n"
+"The Hemingway Mode mimics the experience of writing on a typewriter, not "
+"allowing you to delete any text or doing any kind of editing. \n"
 "\n"
-"Only being able to move forward may be frustrating, but can be an interesting exercise for "
-"improving your writing skills, gaining focus or facing the task on hand with a different mindset.\n"
+"Only being able to move forward may be frustrating, but can be an "
+"interesting exercise for improving your writing skills, gaining focus or "
+"facing the task on hand with a different mindset.\n"
 "  "
 msgstr ""
-"Режим Хемингуэя имитирует процесс печати на пишущей машинке, не позволяя вам удалять текст или "
-"выполнять какое-либо редактирование. \n"
+"Режим Хемингуэя имитирует процесс печати на пишущей машинке, не позволяя вам "
+"удалять текст или выполнять какое-либо редактирование. \n"
 "\n"
-"Возможность двигаться только вперёд может разочаровать, но это интересное упражнение для улучшения "
-"ваших навыков печати, концентрации внимания или решения поставленной задачи с другим настроем.\n"
+"Возможность двигаться только вперёд может разочаровать, но это интересное "
+"упражнение для улучшения ваших навыков печати, концентрации внимания или "
+"решения поставленной задачи с другим настроем.\n"
 "  "
 
 #: data/ui/AboutHemingway.ui:13
@@ -271,8 +290,8 @@ msgstr "Сообщить о _проблеме"
 msgid "Formats"
 msgstr "Форматы"
 
-#: data/ui/Export.ui:67 apostrophe/export_dialog.py:117 apostrophe/export_dialog.py:323
-#: apostrophe/export_dialog.py:327
+#: data/ui/Export.ui:67 apostrophe/export_dialog.py:117
+#: apostrophe/export_dialog.py:323 apostrophe/export_dialog.py:327
 msgid "Export"
 msgstr "Экспортировать"
 
@@ -285,10 +304,12 @@ msgid "Standalone"
 msgstr "Самодостаточный"
 
 #: data/ui/Export.ui:90
-msgid "Use a header and footer to include things like stylesheets and meta information"
+msgid ""
+"Use a header and footer to include things like stylesheets and meta "
+"information"
 msgstr ""
-"Использовать верхний и нижний колонтитулы для включения таких элементов, как таблицы стилей и "
-"метаданные"
+"Использовать верхний и нижний колонтитулы для включения таких элементов, как "
+"таблицы стилей и метаданные"
 
 #: data/ui/Export.ui:96
 msgid "Relative to Absolute"
@@ -306,7 +327,8 @@ msgstr "Оглавление"
 msgid "Number Sections"
 msgstr "Количество разделов"
 
-#: data/ui/Export.ui:119 data/ui/Export.ui:122 data/ui/Export.ui:133 data/ui/Export.ui:137
+#: data/ui/Export.ui:119 data/ui/Export.ui:122 data/ui/Export.ui:133
+#: data/ui/Export.ui:137
 msgid "Page Size"
 msgstr "Размер страницы"
 
@@ -346,78 +368,87 @@ msgstr "Инкрементные маркеры"
 msgid "Show one bullet point after another in a slideshow"
 msgstr "Показывать элементы маркированного списка один за другим в слайдшоу"
 
-#: data/ui/HeaderbarNarrow.ui:26 data/ui/Headerbar.ui:43
+#: data/ui/HeaderbarNarrow.ui:32 data/ui/Headerbar.ui:52
 msgid "Main Menu"
 msgstr "Главное меню"
 
-#: data/ui/HeaderbarNarrow.ui:51 data/ui/Headerbar.ui:10 apostrophe/main_window.py:891
-#: apostrophe/main_window.py:906
+#: data/ui/HeaderbarNarrow.ui:57 data/ui/Headerbar.ui:17
+#: apostrophe/main_window.py:898 apostrophe/main_window.py:913
 msgid "New File"
 msgstr "Новый файл"
 
-#: data/ui/HeaderbarNarrow.ui:55 data/ui/Headerbar.ui:17
+#: data/ui/HeaderbarNarrow.ui:61 data/ui/Headerbar.ui:24
 msgid "_Open"
 msgstr "_Открыть"
 
-#: data/ui/HeaderbarNarrow.ui:59 data/ui/HeaderbarNarrow.ui:63 data/ui/Headerbar.ui:25
+#: data/ui/HeaderbarNarrow.ui:65 data/ui/HeaderbarNarrow.ui:69
+#: data/ui/Headerbar.ui:33
 msgid "_Save"
 msgstr "_Сохранить"
 
-#: data/ui/HeaderbarNarrow.ui:67 data/ui/Headerbar.ui:119
+#: data/ui/HeaderbarNarrow.ui:73 data/ui/Headerbar.ui:128
 msgid "_Save As..."
 msgstr "Сохранить _как…"
 
-#: data/ui/HeaderbarNarrow.ui:90 data/ui/Headerbar.ui:142
+#: data/ui/HeaderbarNarrow.ui:96 data/ui/Headerbar.ui:151
 msgid "Advanced _Export…"
 msgstr "Расширенный _экспорт…"
 
-#: data/ui/HeaderbarNarrow.ui:96 data/ui/Headerbar.ui:148
+#: data/ui/HeaderbarNarrow.ui:102 data/ui/Headerbar.ui:157
 msgid "_Copy HTML"
 msgstr "_Скопировать HTML"
 
-#: data/ui/HeaderbarNarrow.ui:104 data/ui/Headerbar.ui:77
+#: data/ui/HeaderbarNarrow.ui:110 data/ui/Headerbar.ui:86
 msgid "_Hemingway Mode"
 msgstr "Режим _Хемингуэя"
 
-#: data/ui/HeaderbarNarrow.ui:108 data/ui/Headerbar.ui:81
+#: data/ui/HeaderbarNarrow.ui:114 data/ui/Headerbar.ui:90
 msgid "_Focus Mode"
 msgstr "Режим _сосредоточения"
 
-#: data/ui/HeaderbarNarrow.ui:114 data/ui/Headerbar.ui:54
+#: data/ui/HeaderbarNarrow.ui:120 data/ui/Headerbar.ui:63
 msgid "Search in the File"
 msgstr "Поиск в файле"
 
-#: data/ui/HeaderbarNarrow.ui:118 data/ui/Headerbar.ui:87
+#: data/ui/HeaderbarNarrow.ui:124 data/ui/Headerbar.ui:96
 msgid "Find and _Replace"
 msgstr "Найти и _заменить"
 
-#: data/ui/HeaderbarNarrow.ui:124 data/ui/Headerbar.ui:93
+#: data/ui/HeaderbarNarrow.ui:130 data/ui/Headerbar.ui:102
 msgid "_Preferences"
 msgstr "_Параметры"
 
-#: data/ui/HeaderbarNarrow.ui:130 data/ui/Headerbar.ui:99
+#: data/ui/HeaderbarNarrow.ui:136 data/ui/Headerbar.ui:108
 msgid "Open _Tutorial"
 msgstr "Открыть _руководство"
 
-#: data/ui/HeaderbarNarrow.ui:135 data/ui/Headerbar.ui:104
+#: data/ui/HeaderbarNarrow.ui:141 data/ui/Headerbar.ui:113
 msgid "_Keyboard Shortcuts"
 msgstr "_Комбинации клавиш"
 
-#: data/ui/HeaderbarNarrow.ui:139 data/ui/Headerbar.ui:108
+#: data/ui/HeaderbarNarrow.ui:145 data/ui/Headerbar.ui:117
 msgid "_About Apostrophe"
 msgstr "_О приложении «Апостроф»"
 
-#: data/ui/Headerbar.ui:19
+#: data/ui/Headerbar.ui:10
+msgid "Show Outline"
+msgstr ""
+
+#: data/ui/Headerbar.ui:27
 msgid "Open Markdown File"
 msgstr "Открыть файл markdown"
 
-#: data/ui/Headerbar.ui:27
+#: data/ui/Headerbar.ui:36
 msgid "Save Markdown File"
 msgstr "Сохранить файл markdown"
 
 #: data/ui/InlinePreviewPopover.ui:42
 msgid "Not Found"
 msgstr "Ничего не найдено"
+
+#: data/ui/OutlineView.ui:19
+msgid "Outline"
+msgstr ""
 
 #: data/ui/Preferences.ui:12 data/ui/Preferences.ui:13
 msgid "Check Spelling"
@@ -461,7 +492,8 @@ msgstr "Документация по варианту разметки"
 
 #: data/ui/Preferences.ui:65
 msgid "Desired level of security when rendering the preview"
-msgstr "Желаемый уровень безопасности при визуализации предварительного просмотра"
+msgstr ""
+"Желаемый уровень безопасности при визуализации предварительного просмотра"
 
 #: data/ui/PreviewLayoutSwitcher.ui:7 apostrophe/preview_handler.py:212
 #: apostrophe/preview_window.py:32
@@ -779,7 +811,8 @@ msgstr "Код"
 msgid "Link"
 msgstr "Ссылка"
 
-#: data/ui/ToolbarNarrow.ui:242 data/ui/Toolbar.ui:128 apostrophe/text_view_format_inserter.py:435
+#: data/ui/ToolbarNarrow.ui:242 data/ui/Toolbar.ui:128
+#: apostrophe/text_view_format_inserter.py:435
 msgid "Image"
 msgstr "Изображение"
 
@@ -795,51 +828,52 @@ msgstr "Упорядоченный список"
 msgid "Check List"
 msgstr "Список с чек-боксами"
 
-#: data/ui/Window.ui:64
+#: data/ui/Window.ui:70
 msgid "This file may be insecure"
 msgstr "Этот файл может быть небезопасным"
 
-#: data/ui/Window.ui:65
+#: data/ui/Window.ui:71
 msgid ""
 "Previewing files from untrusted sources can be dangerous.\n"
-"If you're unsure about the contents of this file, open it in the Restricted Preview where "
-"javascript and HTML are disabled."
+"If you're unsure about the contents of this file, open it in the Restricted "
+"Preview where javascript and HTML are disabled."
 msgstr ""
 "Просмотр файлов из ненадежных источников может быть опасен.\n"
-"Если вы не уверены в содержимом этого файла, откройте его в режиме ограниченного просмотра, где "
-"javascript и HTML отключены."
+"Если вы не уверены в содержимом этого файла, откройте его в режиме "
+"ограниченного просмотра, где javascript и HTML отключены."
 
-#: data/ui/Window.ui:75
+#: data/ui/Window.ui:81
 msgid "Load Preview"
 msgstr "Загрузить просмотр"
 
-#: data/ui/Window.ui:84
+#: data/ui/Window.ui:90
 msgid "Load Restricted Preview"
 msgstr "Загрузить просмотр в ограниченном варианте"
 
-#: data/ui/Window.ui:180
-msgid "Apostrophe closed unexpectedly. This file has been recovered from an autosave"
+#: data/ui/Window.ui:186
+msgid ""
+"Apostrophe closed unexpectedly. This file has been recovered from an autosave"
 msgstr ""
-"Приложение «Apostrophe» неожиданно закрылось. Этот файл был восстановлен из автоматически "
-"сохранённого"
+"Приложение «Apostrophe» неожиданно закрылось. Этот файл был восстановлен из "
+"автоматически сохранённого"
 
-#: data/ui/Window.ui:196
+#: data/ui/Window.ui:202
 msgid "File Has Changed on Disk"
 msgstr "Файл на диске был изменён"
 
-#: data/ui/Window.ui:206
+#: data/ui/Window.ui:212
 msgid "The file has been changed by another program"
 msgstr "Этот файл был изменен другой программой"
 
-#: data/ui/Window.ui:214
+#: data/ui/Window.ui:224
 msgid "_Discard Changes and Reload"
 msgstr "_Отказаться от изменений и перезагрузить"
 
-#: apostrophe/application.py:303
+#: apostrophe/application.py:305
 msgid "Donate"
 msgstr "Пожертвовать"
 
-#: apostrophe/application.py:304
+#: apostrophe/application.py:306
 msgid "Translations"
 msgstr "Переводы"
 
@@ -856,8 +890,9 @@ msgstr "Показать панель инструментов"
 msgid "Export to %s"
 msgstr "Экспортировать в %s"
 
-#: apostrophe/export_dialog.py:122 apostrophe/export_dialog.py:324 apostrophe/export_dialog.py:329
-#: apostrophe/main_window.py:446 apostrophe/main_window.py:532 apostrophe/main_window.py:655
+#: apostrophe/export_dialog.py:122 apostrophe/export_dialog.py:324
+#: apostrophe/export_dialog.py:329 apostrophe/main_window.py:453
+#: apostrophe/main_window.py:539 apostrophe/main_window.py:662
 msgid "Cancel"
 msgstr "Отменить"
 
@@ -866,6 +901,7 @@ msgid "Apostrophe experienced an error while trying to export:"
 msgstr "При попытке экспортировать в приложении «Апостроф» произошла ошибка:"
 
 #: apostrophe/export_dialog.py:230
+#, python-brace-format
 msgid "Export to {}"
 msgstr "Экспортировать в {}"
 
@@ -925,39 +961,39 @@ msgid "adverb"
 msgstr "наречие"
 
 #. Hemingway Toast
-#: apostrophe/main_window.py:161
+#: apostrophe/main_window.py:165
 msgid "Text can't be deleted while on Hemingway mode"
 msgstr "Нельзя удалять текст в режиме Хемингуэя"
 
-#: apostrophe/main_window.py:164
+#: apostrophe/main_window.py:168
 msgid "Tell me more"
 msgstr "Подробнее"
 
-#: apostrophe/main_window.py:442
+#: apostrophe/main_window.py:449
 msgid "Save your File"
 msgstr "Сохранить ваш файл"
 
-#: apostrophe/main_window.py:445 apostrophe/main_window.py:657
+#: apostrophe/main_window.py:452 apostrophe/main_window.py:664
 msgid "Save"
 msgstr "Сохранить"
 
-#: apostrophe/main_window.py:521
+#: apostrophe/main_window.py:528
 msgid "Markdown Files"
 msgstr "Файлы Markdown"
 
-#: apostrophe/main_window.py:525
+#: apostrophe/main_window.py:532
 msgid "Plain Text Files"
 msgstr "Обычные текстовые файлы"
 
-#: apostrophe/main_window.py:528
+#: apostrophe/main_window.py:535
 msgid "Open a .md file"
 msgstr "Открыть .md файл"
 
-#: apostrophe/main_window.py:531
+#: apostrophe/main_window.py:538
 msgid "Open"
 msgstr "Открыть"
 
-#: apostrophe/main_window.py:609
+#: apostrophe/main_window.py:616
 #, python-brace-format
 msgid ""
 "Failed to detect encoding for file:\n"
@@ -972,17 +1008,20 @@ msgstr ""
 "Произошла ошибка:\n"
 "{err_msg}"
 
-#: apostrophe/main_window.py:649
+#: apostrophe/main_window.py:656
 msgid "Save Changes?"
 msgstr "Сохранить изменения?"
 
-#: apostrophe/main_window.py:650
+#: apostrophe/main_window.py:657
 #, python-format
-msgid "“%s” contains unsaved changes. If you don’t save, all your changes will be permanently lost."
+msgid ""
+"“%s” contains unsaved changes. If you don’t save, all your changes will be "
+"permanently lost."
 msgstr ""
-"«%s» содержит несохраненные изменения. Если не сохранить изменения, они будут безвозвратно утеряны."
+"«%s» содержит несохраненные изменения. Если не сохранить изменения, они "
+"будут безвозвратно утеряны."
 
-#: apostrophe/main_window.py:656
+#: apostrophe/main_window.py:663
 msgid "Discard"
 msgstr "Не сохранять"
 
@@ -1015,10 +1054,12 @@ msgid "Windowed"
 msgstr "В отдельном окне"
 
 #: apostrophe/stats_handler.py:122
+#, python-brace-format
 msgid "{:n} of {:n} Characters"
 msgstr "{:n} из {:n} символов"
 
 #: apostrophe/stats_handler.py:124
+#, python-brace-format
 msgid "{:n} Character"
 msgid_plural "{:n} Characters"
 msgstr[0] "{:n} символ"
@@ -1026,10 +1067,12 @@ msgstr[1] "{:n} символа"
 msgstr[2] "{:n} символов"
 
 #: apostrophe/stats_handler.py:127
+#, python-brace-format
 msgid "{:n} of {:n} Words"
 msgstr "{:n} из {:n} слов"
 
 #: apostrophe/stats_handler.py:129
+#, python-brace-format
 msgid "{:n} Word"
 msgid_plural "{:n} Words"
 msgstr[0] "{:n} слово"
@@ -1037,10 +1080,12 @@ msgstr[1] "{:n} слова"
 msgstr[2] "{:n} слов"
 
 #: apostrophe/stats_handler.py:132
+#, python-brace-format
 msgid "{:n} of {:n} Sentences"
 msgstr "{:n} из {:n} предложения"
 
 #: apostrophe/stats_handler.py:134
+#, python-brace-format
 msgid "{:n} Sentence"
 msgid_plural "{:n} Sentences"
 msgstr[0] "{:n} предложение"
@@ -1048,10 +1093,12 @@ msgstr[1] "{:n} предложения"
 msgstr[2] "{:n} предложений"
 
 #: apostrophe/stats_handler.py:137
+#, python-brace-format
 msgid "{:n} of {:n} Paragraphs"
 msgstr "{:n} из {:n} параграфов"
 
 #: apostrophe/stats_handler.py:139
+#, python-brace-format
 msgid "{:n} Paragraph"
 msgid_plural "{:n} Paragraphs"
 msgstr[0] "{:n} параграф"
@@ -1059,10 +1106,12 @@ msgstr[1] "{:n} параграфа"
 msgstr[2] "{:n} параграфов"
 
 #: apostrophe/stats_handler.py:142
+#, python-brace-format
 msgid "{:d}:{:02d}:{:02d} of {:d}:{:02d}:{:02d} Read Time"
 msgstr "{:d}:{:02d}:{:02d} из {:d}:{:02d}:{:02d} общего времени чтения"
 
 #: apostrophe/stats_handler.py:144
+#, python-brace-format
 msgid "{:d}:{:02d}:{:02d} Read Time"
 msgstr "{:d}:{:02d}:{:02d} - время чтения"
 
@@ -1078,7 +1127,8 @@ msgstr "жирный текст"
 msgid "strikethrough text"
 msgstr "зачёркнутый текст"
 
-#: apostrophe/text_view_format_inserter.py:49 apostrophe/text_view_format_inserter.py:117
+#: apostrophe/text_view_format_inserter.py:49
+#: apostrophe/text_view_format_inserter.py:117
 #: apostrophe/text_view_format_inserter.py:187
 msgid "Item"
 msgstr "Пункт"
@@ -1103,7 +1153,8 @@ msgstr "https://www.example.com"
 msgid "link text"
 msgstr "текст ссылки"
 
-#: apostrophe/text_view_format_inserter.py:429 apostrophe/text_view_format_inserter.py:464
+#: apostrophe/text_view_format_inserter.py:429
+#: apostrophe/text_view_format_inserter.py:464
 msgid "image caption"
 msgstr "подпись к изображению"
 
@@ -1237,19 +1288,24 @@ msgstr "веб-страница"
 #~ msgstr "(.*)"
 
 #~ msgid ""
-#~ "Apostrophe is a GTK based distraction free Markdown editor, originally created by Wolf "
-#~ "Vollprecht and maintained by Manuel Genovés. It uses pandoc as backend for markdown parsing and "
-#~ "offers a very clean and sleek user interface."
+#~ "Apostrophe is a GTK based distraction free Markdown editor, originally "
+#~ "created by Wolf Vollprecht and maintained by Manuel Genovés. It uses "
+#~ "pandoc as backend for markdown parsing and offers a very clean and sleek "
+#~ "user interface."
 #~ msgstr ""
-#~ "Апостроф - это редактор Маркдаун без отвлекающих факторов на основе GTK, изначально созданный "
-#~ "Вольфом Фольпрехтом и поддерживаемый Мануэлем Женовесом. Он использует Pandoc в качестве бэкэнда "
-#~ "для разбора уценок и предлагает чистый, элегантный пользовательский интерфейс."
+#~ "Апостроф - это редактор Маркдаун без отвлекающих факторов на основе GTK, "
+#~ "изначально созданный Вольфом Фольпрехтом и поддерживаемый Мануэлем "
+#~ "Женовесом. Он использует Pandoc в качестве бэкэнда для разбора уценок и "
+#~ "предлагает чистый, элегантный пользовательский интерфейс."
 
 #~ msgid "You can install the recommended TexLive extension with the command:"
-#~ msgstr "Вы можете установить рекомендованное расширение TexLive с помощью команды:"
+#~ msgstr ""
+#~ "Вы можете установить рекомендованное расширение TexLive с помощью команды:"
 
-#~ msgid "flatpak install flathub org.gnome.gitlab.somas.Apostrophe.Plugin.TexLive"
-#~ msgstr "flatpak install flathub org.gnome.gitlab.somas.Apostrophe.Plugin.TexLive"
+#~ msgid ""
+#~ "flatpak install flathub org.gnome.gitlab.somas.Apostrophe.Plugin.TexLive"
+#~ msgstr ""
+#~ "flatpak install flathub org.gnome.gitlab.somas.Apostrophe.Plugin.TexLive"
 
 #~ msgid "or from Gnome-Software"
 #~ msgstr "или с Gnome-Software"

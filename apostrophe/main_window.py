@@ -40,6 +40,7 @@ from apostrophe.text_view import ApostropheTextView
 from apostrophe.text_view_format_inserter import FormatInserter
 from apostrophe.preview_security import PreviewSecurityHandler
 from apostrophe.pride import apply_seasonal_style
+from apostrophe.outline_view import OutlineView
 from apostrophe.sized_bin import ApostropheSizedBin
 
 LOGGER = logging.getLogger('apostrophe')
@@ -58,6 +59,8 @@ class MainWindow(Adw.ApplicationWindow):
     headerbar_narrow = Gtk.Template.Child()
     searchbar = Gtk.Template.Child()
     panels = Gtk.Template.Child()
+    outline_view = Gtk.Template.Child()
+    split_view = Gtk.Template.Child()
     preview_stack = Gtk.Template.Child()
     security_warning = Gtk.Template.Child()
     discard_infobar = Gtk.Template.Child()
@@ -102,6 +105,7 @@ class MainWindow(Adw.ApplicationWindow):
 
         # Setup text editor
         self.textview = self.editor.textview
+        self.outline_view.set_text_view(self.textview)
         self.text_changed_handler_id = None
         self.autosave_timer = None
 
@@ -227,6 +231,9 @@ class MainWindow(Adw.ApplicationWindow):
 
         action = Gio.SimpleAction.new("close", None)
         action.connect("activate", self.do_close_request)
+        self.add_action(action)
+
+        action = Gio.PropertyAction.new("show-outline", self.split_view, "show-sidebar")
         self.add_action(action)
 
         action = Gio.SimpleAction.new("insert-bold")

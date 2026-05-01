@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Apostrophe\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/apostrophe/issues\n"
-"POT-Creation-Date: 2025-08-28 14:33+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-08 14:28+0200\n"
 "PO-Revision-Date: 2025-08-28 22:23+0200\n"
 "Last-Translator: Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
@@ -37,6 +37,7 @@ msgstr "Redigera markdown med stil"
 
 #. developer_name tag deprecated with Appstream 1.0
 #: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:9
+#: data/org.gnome.gitlab.somas.Apostrophe.metainfo.xml.in.in:11
 msgid "Manuel Genovés"
 msgstr "Manuel Genovés"
 
@@ -240,13 +241,13 @@ msgid ""
 "The Hemingway Mode mimics the experience of writing on a typewriter, not "
 "allowing you to delete any text or doing any kind of editing. \n"
 "\n"
-"Only being able to move forward may be frustrating, but can be an interesting "
-"exercise for improving your writing skills, gaining focus or facing the task "
-"on hand with a different mindset.\n"
+"Only being able to move forward may be frustrating, but can be an "
+"interesting exercise for improving your writing skills, gaining focus or "
+"facing the task on hand with a different mindset.\n"
 "  "
 msgstr ""
-"Hemingway-läget härmar upplevelsen av att skriva på en skrivmaskin, och låter "
-"dig inte ta bort någon text eller redigera något. \n"
+"Hemingway-läget härmar upplevelsen av att skriva på en skrivmaskin, och "
+"låter dig inte ta bort någon text eller redigera något. \n"
 "\n"
 "Att endast kunna gå framåt kan vara frustrerande, men det kan vara en "
 "intressant övning för att förbättra dig som skribent, med ökat fokus eller "
@@ -359,79 +360,87 @@ msgstr "Stegvisa punkter"
 msgid "Show one bullet point after another in a slideshow"
 msgstr "Visa en punkt efter en annan i ett bildspel"
 
-#: data/ui/HeaderbarNarrow.ui:26 data/ui/Headerbar.ui:43
+#: data/ui/HeaderbarNarrow.ui:32 data/ui/Headerbar.ui:52
 msgid "Main Menu"
 msgstr "Huvudmeny"
 
-#: data/ui/HeaderbarNarrow.ui:51 data/ui/Headerbar.ui:10
-#: apostrophe/main_window.py:891 apostrophe/main_window.py:906
+#: data/ui/HeaderbarNarrow.ui:57 data/ui/Headerbar.ui:17
+#: apostrophe/main_window.py:898 apostrophe/main_window.py:913
 msgid "New File"
 msgstr "Ny fil"
 
-#: data/ui/HeaderbarNarrow.ui:55 data/ui/Headerbar.ui:17
+#: data/ui/HeaderbarNarrow.ui:61 data/ui/Headerbar.ui:24
 msgid "_Open"
 msgstr "Ö_ppna"
 
-#: data/ui/HeaderbarNarrow.ui:59 data/ui/HeaderbarNarrow.ui:63
-#: data/ui/Headerbar.ui:25
+#: data/ui/HeaderbarNarrow.ui:65 data/ui/HeaderbarNarrow.ui:69
+#: data/ui/Headerbar.ui:33
 msgid "_Save"
 msgstr "_Spara"
 
-#: data/ui/HeaderbarNarrow.ui:67 data/ui/Headerbar.ui:119
+#: data/ui/HeaderbarNarrow.ui:73 data/ui/Headerbar.ui:128
 msgid "_Save As..."
 msgstr "_Spara som…"
 
-#: data/ui/HeaderbarNarrow.ui:90 data/ui/Headerbar.ui:142
+#: data/ui/HeaderbarNarrow.ui:96 data/ui/Headerbar.ui:151
 msgid "Advanced _Export…"
 msgstr "Avancerad _export…"
 
-#: data/ui/HeaderbarNarrow.ui:96 data/ui/Headerbar.ui:148
+#: data/ui/HeaderbarNarrow.ui:102 data/ui/Headerbar.ui:157
 msgid "_Copy HTML"
 msgstr "_Kopiera HTML"
 
-#: data/ui/HeaderbarNarrow.ui:104 data/ui/Headerbar.ui:77
+#: data/ui/HeaderbarNarrow.ui:110 data/ui/Headerbar.ui:86
 msgid "_Hemingway Mode"
 msgstr "_Hemingway-läge"
 
-#: data/ui/HeaderbarNarrow.ui:108 data/ui/Headerbar.ui:81
+#: data/ui/HeaderbarNarrow.ui:114 data/ui/Headerbar.ui:90
 msgid "_Focus Mode"
 msgstr "_Fokusläge"
 
-#: data/ui/HeaderbarNarrow.ui:114 data/ui/Headerbar.ui:54
+#: data/ui/HeaderbarNarrow.ui:120 data/ui/Headerbar.ui:63
 msgid "Search in the File"
 msgstr "Sök i filen"
 
-#: data/ui/HeaderbarNarrow.ui:118 data/ui/Headerbar.ui:87
+#: data/ui/HeaderbarNarrow.ui:124 data/ui/Headerbar.ui:96
 msgid "Find and _Replace"
 msgstr "Sök och _ersätt"
 
-#: data/ui/HeaderbarNarrow.ui:124 data/ui/Headerbar.ui:93
+#: data/ui/HeaderbarNarrow.ui:130 data/ui/Headerbar.ui:102
 msgid "_Preferences"
 msgstr "_Inställningar"
 
-#: data/ui/HeaderbarNarrow.ui:130 data/ui/Headerbar.ui:99
+#: data/ui/HeaderbarNarrow.ui:136 data/ui/Headerbar.ui:108
 msgid "Open _Tutorial"
 msgstr "Öppna _handledning"
 
-#: data/ui/HeaderbarNarrow.ui:135 data/ui/Headerbar.ui:104
+#: data/ui/HeaderbarNarrow.ui:141 data/ui/Headerbar.ui:113
 msgid "_Keyboard Shortcuts"
 msgstr "_Tangentbordsgenvägar"
 
-#: data/ui/HeaderbarNarrow.ui:139 data/ui/Headerbar.ui:108
+#: data/ui/HeaderbarNarrow.ui:145 data/ui/Headerbar.ui:117
 msgid "_About Apostrophe"
 msgstr "_Om Apostrophe"
 
-#: data/ui/Headerbar.ui:19
+#: data/ui/Headerbar.ui:10
+msgid "Show Outline"
+msgstr ""
+
+#: data/ui/Headerbar.ui:27
 msgid "Open Markdown File"
 msgstr "Öppna markdown-fil"
 
-#: data/ui/Headerbar.ui:27
+#: data/ui/Headerbar.ui:36
 msgid "Save Markdown File"
 msgstr "Spara markdown-fil"
 
 #: data/ui/InlinePreviewPopover.ui:42
 msgid "Not Found"
 msgstr "Hittades inte"
+
+#: data/ui/OutlineView.ui:19
+msgid "Outline"
+msgstr ""
 
 #: data/ui/Preferences.ui:12 data/ui/Preferences.ui:13
 msgid "Check Spelling"
@@ -810,11 +819,11 @@ msgstr "Ordnad lista"
 msgid "Check List"
 msgstr "Krysslista"
 
-#: data/ui/Window.ui:64
+#: data/ui/Window.ui:70
 msgid "This file may be insecure"
 msgstr "Denna fil kan vara osäker"
 
-#: data/ui/Window.ui:65
+#: data/ui/Window.ui:71
 msgid ""
 "Previewing files from untrusted sources can be dangerous.\n"
 "If you're unsure about the contents of this file, open it in the Restricted "
@@ -824,38 +833,38 @@ msgstr ""
 "Om du är osäker på innehållet i denna fil kan du öppna den i den begränsade "
 "förhandsgranskningen där javascript och HTML har inaktiverats."
 
-#: data/ui/Window.ui:75
+#: data/ui/Window.ui:81
 msgid "Load Preview"
 msgstr "Läs in förhandsgranskning"
 
-#: data/ui/Window.ui:84
+#: data/ui/Window.ui:90
 msgid "Load Restricted Preview"
 msgstr "Läs in begränsad förhandsgranskning"
 
-#: data/ui/Window.ui:180
+#: data/ui/Window.ui:186
 msgid ""
 "Apostrophe closed unexpectedly. This file has been recovered from an autosave"
 msgstr ""
 "Apostrophe stängdes oväntat. Denna fil har återhämtats från en automatisk "
 "sparning"
 
-#: data/ui/Window.ui:196
+#: data/ui/Window.ui:202
 msgid "File Has Changed on Disk"
 msgstr "Filen har ändrats på disk"
 
-#: data/ui/Window.ui:206
+#: data/ui/Window.ui:212
 msgid "The file has been changed by another program"
 msgstr "Filen har ändrats av ett annat program"
 
-#: data/ui/Window.ui:214
+#: data/ui/Window.ui:224
 msgid "_Discard Changes and Reload"
 msgstr "_Förkasta ändringar och läs in på nytt"
 
-#: apostrophe/application.py:303
+#: apostrophe/application.py:305
 msgid "Donate"
 msgstr "Donera"
 
-#: apostrophe/application.py:304
+#: apostrophe/application.py:306
 msgid "Translations"
 msgstr "Översättningar"
 
@@ -873,8 +882,8 @@ msgid "Export to %s"
 msgstr "Exportera till %s"
 
 #: apostrophe/export_dialog.py:122 apostrophe/export_dialog.py:324
-#: apostrophe/export_dialog.py:329 apostrophe/main_window.py:446
-#: apostrophe/main_window.py:532 apostrophe/main_window.py:655
+#: apostrophe/export_dialog.py:329 apostrophe/main_window.py:453
+#: apostrophe/main_window.py:539 apostrophe/main_window.py:662
 msgid "Cancel"
 msgstr "Avbryt"
 
@@ -883,6 +892,7 @@ msgid "Apostrophe experienced an error while trying to export:"
 msgstr "Apostrophe råkade ut för ett fel vid försök att exportera:"
 
 #: apostrophe/export_dialog.py:230
+#, python-brace-format
 msgid "Export to {}"
 msgstr "Exportera till {}"
 
@@ -942,39 +952,39 @@ msgid "adverb"
 msgstr "adverb"
 
 #. Hemingway Toast
-#: apostrophe/main_window.py:161
+#: apostrophe/main_window.py:165
 msgid "Text can't be deleted while on Hemingway mode"
 msgstr "Text kan inte tas bort i Hemingway-läge"
 
-#: apostrophe/main_window.py:164
+#: apostrophe/main_window.py:168
 msgid "Tell me more"
 msgstr "Berätta mer"
 
-#: apostrophe/main_window.py:442
+#: apostrophe/main_window.py:449
 msgid "Save your File"
 msgstr "Spara din fil"
 
-#: apostrophe/main_window.py:445 apostrophe/main_window.py:657
+#: apostrophe/main_window.py:452 apostrophe/main_window.py:664
 msgid "Save"
 msgstr "Spara"
 
-#: apostrophe/main_window.py:521
+#: apostrophe/main_window.py:528
 msgid "Markdown Files"
 msgstr "Markdown-filer"
 
-#: apostrophe/main_window.py:525
+#: apostrophe/main_window.py:532
 msgid "Plain Text Files"
 msgstr "Oformaterade text-filer"
 
-#: apostrophe/main_window.py:528
+#: apostrophe/main_window.py:535
 msgid "Open a .md file"
 msgstr "Öppna en .md-fil"
 
-#: apostrophe/main_window.py:531
+#: apostrophe/main_window.py:538
 msgid "Open"
 msgstr "Öppna"
 
-#: apostrophe/main_window.py:609
+#: apostrophe/main_window.py:616
 #, python-brace-format
 msgid ""
 "Failed to detect encoding for file:\n"
@@ -989,11 +999,11 @@ msgstr ""
 "Felet var:\n"
 "{err_msg}"
 
-#: apostrophe/main_window.py:649
+#: apostrophe/main_window.py:656
 msgid "Save Changes?"
 msgstr "Spara ändringar?"
 
-#: apostrophe/main_window.py:650
+#: apostrophe/main_window.py:657
 #, python-format
 msgid ""
 "“%s” contains unsaved changes. If you don’t save, all your changes will be "
@@ -1002,7 +1012,7 @@ msgstr ""
 "”%s” innehåller osparade ändringar. Om du inte sparar kommer dina ändringar "
 "förloras permanent."
 
-#: apostrophe/main_window.py:656
+#: apostrophe/main_window.py:663
 msgid "Discard"
 msgstr "Förkasta"
 
@@ -1035,50 +1045,60 @@ msgid "Windowed"
 msgstr "Fönsterläge"
 
 #: apostrophe/stats_handler.py:122
+#, python-brace-format
 msgid "{:n} of {:n} Characters"
 msgstr "{:n} av {:n} tecken"
 
 #: apostrophe/stats_handler.py:124
+#, python-brace-format
 msgid "{:n} Character"
 msgid_plural "{:n} Characters"
 msgstr[0] "{:n} tecken"
 msgstr[1] "{:n} tecken"
 
 #: apostrophe/stats_handler.py:127
+#, python-brace-format
 msgid "{:n} of {:n} Words"
 msgstr "{:n} av {:n} ord"
 
 #: apostrophe/stats_handler.py:129
+#, python-brace-format
 msgid "{:n} Word"
 msgid_plural "{:n} Words"
 msgstr[0] "{:n} ord"
 msgstr[1] "{:n} ord"
 
 #: apostrophe/stats_handler.py:132
+#, python-brace-format
 msgid "{:n} of {:n} Sentences"
 msgstr "{:n} av {:n} meningar"
 
 #: apostrophe/stats_handler.py:134
+#, python-brace-format
 msgid "{:n} Sentence"
 msgid_plural "{:n} Sentences"
 msgstr[0] "{:n} mening"
 msgstr[1] "{:n} meningar"
 
 #: apostrophe/stats_handler.py:137
+#, python-brace-format
 msgid "{:n} of {:n} Paragraphs"
 msgstr "{:n} av {:n} stycken"
 
 #: apostrophe/stats_handler.py:139
+#, python-brace-format
 msgid "{:n} Paragraph"
 msgid_plural "{:n} Paragraphs"
 msgstr[0] "{:n} stycke"
 msgstr[1] "{:n} stycken"
 
 #: apostrophe/stats_handler.py:142
+#, python-brace-format
 msgid "{:d}:{:02d}:{:02d} of {:d}:{:02d}:{:02d} Read Time"
 msgstr "{:d}:{:02d}:{:02d} av {:d}:{:02d}:{:02d} lästid"
 
 #: apostrophe/stats_handler.py:144
+#, python-brace-format
 msgid "{:d}:{:02d}:{:02d} Read Time"
 msgstr "{:d}:{:02d}:{:02d} lästid"
 
@@ -1255,9 +1275,9 @@ msgstr "webbplats"
 #~ "user interface."
 #~ msgstr ""
 #~ "Apostrophe är en GTK-baserad distraktionsfri Markdown-redigerare, "
-#~ "ursprungligen skapad av Wolf Vollprecht och underhållen av Manuel Genovés. "
-#~ "Den använder pandoc som bakgrundsprogram för markdown-tolkning och "
-#~ "erbjuder ett mycket rent och elegant användargränssnitt."
+#~ "ursprungligen skapad av Wolf Vollprecht och underhållen av Manuel "
+#~ "Genovés. Den använder pandoc som bakgrundsprogram för markdown-tolkning "
+#~ "och erbjuder ett mycket rent och elegant användargränssnitt."
 
 #~ msgid "You can install the recommended TexLive extension with the command:"
 #~ msgstr ""

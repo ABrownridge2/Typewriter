@@ -6,6 +6,12 @@
     <child>
       <object class="AdwHeaderBar" id="headerbar">
         <child type="start">
+          <object class="GtkToggleButton" id="outline_button">
+            <property name="action-name">win.show-outline</property>
+            <property name="icon-name">view-list-bullet-symbolic</property>
+          </object>
+        </child>
+        <child type="start">
           <object class="GtkToggleButton" id="preview_button">
             <property name="action-name"></property>
             <property name="icon-name">view-dual-symbolic</property>
