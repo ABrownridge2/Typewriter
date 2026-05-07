@@ -512,7 +512,12 @@ class MainWindow(Adw.ApplicationWindow):
 
         def on_response(dialog, response):
             if response == Gtk.ResponseType.ACCEPT:
-                self.get_application().open([dialog.get_file()], "")
+                selected_file = dialog.get_file()
+
+                if self.settings.get_boolean("ask-open-window"):
+                    self._show_open_window_dialog(selected_file)
+                else:
+                    self.get_application().open([selected_file], "")
 
         markdown_filter = Gtk.FileFilter.new()
         markdown_filter.add_mime_type('text/markdown')
@@ -538,12 +543,45 @@ class MainWindow(Adw.ApplicationWindow):
         self.filechooser.add_filter(markdown_filter)
         self.filechooser.add_filter(plaintext_filter)
 
+        if self.current.base_path != "/":
+            self.filechooser.set_current_folder(Gio.File.new_for_path(self.current.base_path))
+
         self.filechooser.connect("response", on_response)
         self.filechooser.show()
 
+    def _show_open_window_dialog(self, file):
+        """Show dialog asking whether to open file in new or current window"""
+        file_info = file.query_info("standard::display-name",
+                                     Gio.FileQueryInfoFlags.NONE,
+                                     None)
+        filename = file_info.get_attribute_as_string("standard::display-name")
+
+        dialog = Adw.AlertDialog.new(_("Open File"),
+                                     _("Where do you want to open \"%s\"?") % filename)
+        dialog.add_response("cancel", _("Cancel"))
+        dialog.add_response("current", _("Current Window"))
+        dialog.add_response("new", _("New Window"))
+        dialog.set_response_appearance("new", Adw.ResponseAppearance.SUGGESTED)
+        dialog.set_default_response("new")
+        dialog.set_close_response("cancel")
+
+        def on_dialog_response(alert_dialog, response):
+            if response == "new":
+                self.get_application().open([file], "")
+            elif response == "current":
+                self.check_change(lambda _: self.load_file(file))
+
+        dialog.connect("response", on_dialog_response)
+        dialog.present(self)
+
     def open_from_gvariant(self, _action, gvariant):
         self.headerbar.open_menu.popdown()
-        self.get_application().open([Gio.File.new_for_uri(gvariant.get_string())], "")
+        file = Gio.File.new_for_uri(gvariant.get_string())
+
+        if self.settings.get_boolean("ask-open-window"):
+            self._show_open_window_dialog(file)
+        else:
+            self.get_application().open([file], "")
 
     def load_file(self, file=None):
         """Open File from command line or open / open recent etc."""
@@ -555,8 +593,11 @@ class MainWindow(Adw.ApplicationWindow):
         if self.text_changed_handler_id:
             self.textview.get_buffer().disconnect(self.text_changed_handler_id)
 
-        if spelling_language := file.query_info("metadata::spelling-language", Gio.FileQueryInfoFlags.NONE).get_attribute_string("metadata::spelling-language"):
-            self.textview.spelling_checker.set_language(spelling_language)
+        try:
+            if spelling_language := file.query_info("metadata::spelling-language", Gio.FileQueryInfoFlags.NONE).get_attribute_string("metadata::spelling-language"):
+                self.textview.spelling_checker.set_language(spelling_language)
+        except GLib.GError:
+            pass
 
         self.current.gfile.load_contents_async(None,
                                                self._load_contents_cb, None)
@@ -882,11 +923,14 @@ class File(GObject.Object):
                 self.path = file.get_parent().get_uri()
                 self.base_path = "/"
 
-            file_info = file.query_info("standard",
-                                        Gio.FileQueryInfoFlags.NONE,
-                                        None)
-            self.title = file_info.get_attribute_as_string(
-                "standard::display-name")
+            try:
+                file_info = file.query_info("standard",
+                                            Gio.FileQueryInfoFlags.NONE,
+                                            None)
+                self.title = file_info.get_attribute_as_string(
+                    "standard::display-name")
+            except GLib.GError:
+                self.title = file.get_basename()
         else:
             self.title = _("New File")
             self.base_path = "/"

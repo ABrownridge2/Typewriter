@@ -26,6 +26,12 @@
               </object>
             </child>
             <child>
+              <object class="AdwSwitchRow" id="ask_open_window_row">
+                <property name="title" translatable="yes">Ask Where to Open Files</property>
+                <property name="subtitle" translatable="yes">Show a dialog to choose between opening in a new window or current window</property>
+              </object>
+            </child>
+            <child>
               <object class="AdwSwitchRow" id="session_restore_row">
                 <property name="visible">False</property>
                 <property name="title" translatable="yes">Restore Session</property>
