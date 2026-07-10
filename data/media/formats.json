@@ -3,7 +3,7 @@
       "name": "PDF",
       "ext": "pdf",
       "to": "pdf",
-      "engine": "typst"
+      "engine": "weasyprint"
     },
     {
       "name": "PDF (LaTeX)",
