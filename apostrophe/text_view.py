@@ -141,8 +141,8 @@ class ApostropheTextView(GtkSource.View):
 
         # Drag and drop
         formats = Gdk.ContentFormatsBuilder.new()
-        formats.add_gtype(Gio.File)
         formats.add_gtype(GObject.TYPE_STRING)
+        formats.add_gtype(Gdk.FileList)
         drop_target = Gtk.DropTarget(formats=formats.to_formats(), actions=Gdk.DragAction.COPY)
         drop_target.connect('drop', self.on_drop)
         self.add_controller(drop_target)
@@ -171,9 +171,10 @@ class ApostropheTextView(GtkSource.View):
 
     def on_drop(self, drop_target, content, _x, _y):
         # check if a file was dropped
-        try:
+        def for_each_file(content):
             # if we got a file, get its uri
             if isinstance(content, Gio.File):
+                LOGGER.info('This is a Gio.File instance')
                 content = content.get_uri()
             GLib.Uri.is_valid(content, GLib.UriFlags.NONE)
             uri = GLib.Uri.parse(content, GLib.UriFlags.NONE)
@@ -212,26 +213,32 @@ class ApostropheTextView(GtkSource.View):
                 content = "[{}]({})".format(_("web page"), content)
                 limit_left = 1
                 limit_right = len(_("web page"))
-        # otherwise we just received text
-        except Exception as e:
-            # delete automatically added DnD text
+        
+
+            self.buffer.place_cursor(self.buffer.get_iter_at_mark(
+                self.buffer.get_mark('gtk_drag_target')))
+            self.buffer.insert_at_cursor(content)
             insert_mark = self.buffer.get_insert()
-            cursor_iter_l, cursor_iter_r = self.buffer.get_selection_bounds()
-            self.buffer.delete(cursor_iter_l, cursor_iter_r)
-
-            limit_left = 0
-            limit_right = 0
-
-        self.buffer.place_cursor(self.buffer.get_iter_at_mark(
-            self.buffer.get_mark('gtk_drag_target')))
-        self.buffer.insert_at_cursor(content)
-        insert_mark = self.buffer.get_insert()
-        selection_bound = self.buffer.get_selection_bound()
-        cursor_iter = self.buffer.get_iter_at_mark(insert_mark)
-        cursor_iter.backward_chars(len(content) - limit_left)
-        self.buffer.move_mark(insert_mark, cursor_iter)
-        cursor_iter.forward_chars(limit_right)
-        self.buffer.move_mark(selection_bound, cursor_iter)
+            selection_bound = self.buffer.get_selection_bound()
+            cursor_iter = self.buffer.get_iter_at_mark(insert_mark)
+            cursor_iter.backward_chars(len(content) - limit_left)
+            self.buffer.move_mark(insert_mark, cursor_iter)
+            cursor_iter.forward_chars(limit_right)
+            self.buffer.move_mark(selection_bound, cursor_iter)
+        
+        try:
+            # if it is a file list
+            if isinstance(content, Gdk.FileList):
+                LOGGER.info('This is a Gdk.FileList instance')
+                files = content.get_files()
+                for file in files:
+                    LOGGER.info('%s', file.get_path())
+                    for_each_file(file)
+            else:
+                LOGGER.info('This is text')
+        
+        except Exception as e:
+            LOGGER.error('Error handling dropped content: %s', e)
 
     def get_text(self):
         start_iter = self.buffer.get_start_iter()
