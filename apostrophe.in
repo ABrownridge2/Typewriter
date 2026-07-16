@@ -19,6 +19,7 @@
 
 import sys
 import os
+import multiprocessing
 
 import gettext
 import locale
@@ -45,6 +46,7 @@ locale.bindtextdomain('apostrophe', localedir)
 gettext.textdomain('apostrophe')
 gettext.bindtextdomain('apostrophe', localedir)
 
+multiprocessing.set_start_method('fork')
 
 def run_application():
     from apostrophe.application import Application
