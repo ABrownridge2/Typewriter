@@ -500,10 +500,25 @@ class MainWindow(Adw.ApplicationWindow):
     def copy_html_to_clipboard(self, _widget=None, _date=None):
         """Copies only html without headers etc. to Clipboard
         """
-
-        output = helpers.pandoc_convert(self.textview.get_text())
         clipboard = self.get_clipboard()
-        clipboard.set(output)
+
+        text = self.textview.get_text()
+
+        converted_data = helpers.pandoc_convert(text).encode("utf-8")
+
+        converted_bytes = GLib.Bytes.new(converted_data)
+
+        content_provider = Gdk.ContentProvider.new_union([
+            Gdk.ContentProvider.new_for_bytes(
+                "text/html",
+                converted_bytes
+            ),
+            Gdk.ContentProvider.new_for_bytes(
+                "text/plain;charset=utf-8",
+                converted_bytes
+            ),
+        ])
+        clipboard.set_content(content_provider)
 
     def open_document(self, _action, _value):
         """open the desired file
