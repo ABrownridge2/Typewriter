@@ -5,14 +5,14 @@
          xmlns="http://usefulinc.com/ns/doap#">
 
   <name xml:lang="en">Apostrophe</name>
-  <shortdesc xml:lang="en">Edit Markdown in style</shortdesc>
-  <homepage rdf:resource="https://gitlab.gnome.org/World/apostrophe" />
+  <shortdesc xml:lang="en">Type better. Type free.</shortdesc>
+  <homepage rdf:resource="https://" />
   <bug-database rdf:resource="https://gitlab.gnome.org/World/apostrophe/issues"/>
   <programming-language>Python</programming-language>
 
   <maintainer>
     <foaf:Person>
-      <foaf:name>Manuel Genovés</foaf:name>
+      <foaf:name>linuxguy123456</foaf:name>
       <foaf:mbox rdf:resource="mailto:manugen@gnome.org" />
       <foaf:account>
         <foaf:OnlineAccount>
